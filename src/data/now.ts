@@ -5,7 +5,7 @@
  * stale date is worse than no page. Keep entries to things genuinely active.
  */
 
-export const updated = '2026-11-03';
+export const updated = '2026-11-22';
 
 export type NowItem = {
   title: string;
@@ -15,15 +15,15 @@ export type NowItem = {
 
 export const current: NowItem[] = [
   {
-    title: 'Thirteen manuscripts in review',
+    title: 'Nine manuscripts in review, four being revised',
     detail:
-      'Most of what was rebuilt after the September rejections has gone back in: the thread-scaling paper extended for IEEE TPDS, the decode-roofline paper rebuilt for IEEE IoT-J, and the energy paper re-homed to an Elsevier special issue on energy-aware AI. Now in review: nine at IEEE journals, two at ACM TECS, one at Elsevier SUSCOM, and one at HotMobile 2027. The thermal-margin study, returned on scope by IEEE TSUSC, went to IEEE Transactions on Mobile Computing on 16 October, and the rebuilt anytime-inference paper went to IEEE Transactions on Emerging Topics in Computing on 18 October.',
+      'In review: seven at IEEE journals (Transactions on Mobile Computing, Transactions on Parallel and Distributed Systems, the Internet of Things Journal twice, Embedded Systems Letters twice, and Design & Test), one at Elsevier SUSCOM, and one at HotMobile 2027, whose decision is due 16 December. Four came back between 21 October and 20 November: the LLM wake study and the CNN memory-wall study from ACM TECS, the anytime-inference study from IEEE TETC, and the break-even study from IEEE Transactions on Computers. Each is being revised against its reviews for a new venue.',
     status: 'In review',
   },
   {
     title: 'A first study in a second field',
     detail:
-      'A weekend research sprint on multi-agent AI safety: what anti-collusion levers actually cost in a simulated LLM seller market. Submitted 24 October with the code and report public and every reported number recomputed from the raw runs by a claim checker; sprint results in mid-November. A larger follow-up replication then moved the baseline and withdrew two of the report\u2019s supported levers, in public, and the workshop version in preparation is being rebuilt around that non-replication.',
+      'A weekend research sprint on multi-agent AI safety: what anti-collusion levers actually cost in a simulated LLM seller market. Submitted 24 October with the code and report public and every reported number recomputed from the raw runs by a claim checker; it placed in the top quarter of more than 390 entries. A larger follow-up replication then moved the baseline and withdrew two of the report\u2019s supported levers, in public, and the workshop version in preparation is being rebuilt around that non-replication.',
     status: 'Submitted',
   },
   {
@@ -35,13 +35,13 @@ export const current: NowItem[] = [
   {
     title: 'A first journal manuscript to review',
     detail:
-      'Invited by an IEEE Internet of Things Journal associate editor on 2 November and accepted: one manuscript to review, due mid-November. The first journal assignment after seven at JOSS.',
-    status: 'Reviewing',
+      'Invited by an IEEE Internet of Things Journal associate editor on 2 November and accepted; the review was delivered on 16 November. The first journal assignment after seven at JOSS.',
+    status: 'Delivered',
   },
   {
     title: 'JOSS reviewing, seven assignments deep',
     detail:
-      'Four reviews completed: nsEVDx, published 6 September as doi:10.21105/joss.11187; Optiland, with the recommendation at the editor; and spherical (VLT/SPHERE high-contrast imaging) and graph-pes (graph-based potential-energy models), each with the full checklist complete. Two are in progress: PySlyde, a pathology preprocessing toolkit, and Battflow, a battery-electrolyte workflow. The seventh, NN-Lite (benchmarking PyTorch models on Android devices), was assigned on 16 October. Seven assignments, seven different editors.',
+      'Four reviews completed: nsEVDx, published 6 September as doi:10.21105/joss.11187; Optiland, published 4 November as doi:10.21105/joss.11170; and spherical (VLT/SPHERE high-contrast imaging) and graph-pes (graph-based potential-energy models), each with the full checklist complete. Two are in progress: PySlyde, a pathology preprocessing toolkit, and Battflow, a battery-electrolyte workflow. The seventh, NN-Lite (benchmarking PyTorch models on Android devices), was assigned on 16 October. Seven assignments, seven different editors.',
     status: 'Reviewing',
   },
   {

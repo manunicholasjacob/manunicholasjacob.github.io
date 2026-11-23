@@ -71,10 +71,11 @@ export const papers: Paper[] = [
       ['Silicon', 'Arm Cortex-A76, revalidated on x86'],
       ['Instrumentation', 'perf counters + PMIC power'],
     ],
-    venue: 'ACM Transactions on Embedded Computing Systems',
+    // TECS-2026-0220, declined 11 Nov 2026 (three referees). Being revised.
+    venue: 'Not under review',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Submitted 28 Jul 2026',
+    status: 'Being revised',
+    dateline: 'Declined at ACM TECS, 11 Nov 2026',
     year: '2026',
     topics: ['Roofline', 'Memory bandwidth', 'Cortex-A76'],
     submitted: '2026-07-28',
@@ -196,10 +197,11 @@ export const papers: Paper[] = [
     headline: 'Quantization compresses the exit ladder from 20.6x to 6.9x',
     /* Rebuilt around a measured state-of-the-art baseline, then submitted to
        IEEE TETC (Technical Track 5) on 18 Oct 2026; manuscript ID pending. */
-    venue: 'IEEE Transactions on Emerging Topics in Computing',
+    // TETC-2026-10-0573, desk rejected 18 Nov 2026. Being revised.
+    venue: 'Not under review',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Submitted 18 Oct 2026',
+    status: 'Being revised',
+    dateline: 'Desk-rejected at IEEE TETC, 18 Nov 2026',
     year: '2026',
     topics: ['Anytime inference', 'SLO', 'Thermal'],
     submitted: '2026-10-18',
@@ -211,10 +213,11 @@ export const papers: Paper[] = [
       'The wake transient for on-device LLMs, where the model is 50 to 100x larger than a CNN. A phase-level decomposition shows about a fifth of the tax is the loader rather than the storage device, and a purpose-built loader recovers it.',
     headline: 'A fifth of the LLM wake tax is software, and a better loader wins it back',
     // TECS-2026-0241, submitted 17 Aug 2026. Venue moved from IEEE IoT-J.
-    venue: 'ACM Transactions on Embedded Computing Systems',
+    // Declined 21 Oct 2026. Being revised.
+    venue: 'Not under review',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Submitted 17 Aug 2026',
+    status: 'Being revised',
+    dateline: 'Declined at ACM TECS, 21 Oct 2026',
     submitted: '2026-08-17',
     year: '2026',
     topics: ['LLM inference', 'Duty cycling', 'Storage'],
@@ -246,10 +249,11 @@ export const papers: Paper[] = [
     // TC-2026-09-1048, received 7 Sep 2026. The CAL Letter (0285) was
     // declined 5 Sep with one strongly positive review; the regular-paper
     // version answers the other two.
-    venue: 'IEEE Transactions on Computers',
+    // Declined 20 Nov 2026. Being revised for another venue.
+    venue: 'Not under review',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Resubmitted as a regular paper 6 Sep 2026',
+    status: 'Being revised',
+    dateline: 'Declined at IEEE TC, 20 Nov 2026',
     submitted: '2026-09-06',
     year: '2026',
     topics: ['Energy', 'Multithreading', 'Parallelism'],
@@ -281,7 +285,7 @@ export const papers: Paper[] = [
 
 export const featuredPapers = papers.filter((p) => p.featured);
 export const submittedCount = papers.filter((p) =>
-  /review|revision/i.test(p.status),
+  /under review/i.test(p.status),
 ).length;
 
 /**

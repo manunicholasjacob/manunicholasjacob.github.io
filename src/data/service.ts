@@ -43,19 +43,19 @@ export const peerReview: ServiceEntry[] = [
     tag: 'CORE A',
   },
   {
-    role: 'Reviewer, first manuscript assigned',
+    role: 'Reviewer, review delivered',
     org: 'IEEE Internet of Things Journal',
     venue: 'IEEE Internet of Things Journal',
     detail:
-      'Invited by an associate editor and accepted on 2 November 2026; one manuscript under review, due mid-November. Peer review is confidential, so that is all this entry will ever say about it.',
+      'Invited by an associate editor and accepted on 2 November 2026; the review was delivered on 16 November. Peer review is confidential, so that is all this entry will ever say about it.',
     period: '2026',
   },
   {
-    role: 'Reviewer, review delivered',
+    role: 'Reviewer, paper published',
     org: 'JOSS: Optiland',
     venue: 'Journal of Open Source Software',
     detail:
-      'An open-source optical design package. All 31 checklist items worked and the recommendation sent to the editor on 19 August 2026. Three issues went to the authors and all three were resolved: a benchmark script behind a published table that was not in the repository, a paper example that could not run as a script, and a throughput collapse on a 4 GB card that shows up well before the memory actually runs out. The last of those came from building the package and running its own GPU benchmark rather than reading the number in the paper, and the maintainer reproduced it on a different card. The recommendation is not the decision; the paper sits with its editor.',
+      'An open-source optical design package. All 31 checklist items worked and the recommendation sent to the editor on 19 August 2026. Three issues went to the authors and all three were resolved: a benchmark script behind a published table that was not in the repository, a paper example that could not run as a script, and a throughput collapse on a 4 GB card that shows up well before the memory actually runs out. The last of those came from building the package and running its own GPU benchmark rather than reading the number in the paper, and the maintainer reproduced it on a different card. The paper was accepted and published on 4 November 2026 as doi:10.21105/joss.11170.',
     period: '2026',
     link: {
       label: 'The review, in the open',

@@ -46,7 +46,7 @@ const paperGroups = [
   },
   {
     label: 'In preparation',
-    note: 'Complete and submission-ready, not yet submitted.',
+    note: 'Not currently under review: being prepared or revised for submission.',
     items: papers.filter(
       (x) => !/under review/i.test(x.status) && !/revision/i.test(x.status),
     ),
