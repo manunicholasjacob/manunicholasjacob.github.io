@@ -28,7 +28,7 @@ export const machines: Machine[] = [
       'Hardware performance counters via perf',
     ],
     status: 'Active',
-    note: 'Every published edge-inference number on this site came off this class of machine.',
+    note: 'Every edge-inference number on this site came off this class of machine.',
     image: '/img/pi5.jpg',
     imageAlt:
       'A Raspberry Pi 5 single-board computer on a cutting mat, showing the Broadcom BCM2712 SoC, the LPDDR4X package, the 40-pin header and the PCIe connector',
@@ -84,7 +84,7 @@ export const rules: Rule[] = [
   },
   {
     title: 'Ship the harness',
-    body: 'Every published result has a public repository with the code and data that produced it, archived on Zenodo with a citable DOI. If a reviewer cannot re-run it, it is an anecdote.',
+    body: 'Every reported result has a public repository with the code and data that produced it, archived on Zenodo with a citable DOI. If a reviewer cannot re-run it, it is an anecdote.',
   },
   {
     title: 'Record what constrained the run, not only what ran it',

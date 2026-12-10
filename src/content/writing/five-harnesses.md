@@ -74,7 +74,7 @@ standard library, and nothing crosses the network inside a measurement window.
 A framework that produces different numbers from the scripts it replaced is
 worthless, however tidy it is. So the first thing I did was backfill the previous
 campaign's raw measurements into the new record format and check that the
-analysis layer reproduced its published fits.
+analysis layer reproduced its reported fits.
 
 It did, exactly. Then I ran the whole campaign again, natively, weeks later, on
 the same board.

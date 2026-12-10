@@ -67,7 +67,7 @@ export const peerReview: ServiceEntry[] = [
     org: 'JOSS: nsEVDx',
     venue: 'Journal of Open Source Software',
     detail:
-      'A Python library for non-stationary extreme value distributions, assigned 20 August 2026. The review filed three substantive issues against the samplers, verified the fixes against a fresh install from PyPI, and completed on 2 September; the paper was published on 6 September 2026 as doi:10.21105/joss.11187, with the review public under the published paper.',
+      'A Python library for non-stationary extreme value distributions, assigned 20 August 2026. The review filed three substantive issues against the samplers, verified the fixes against a fresh install from PyPI, and completed on 2 September; the paper was published on 5 September 2026 as doi:10.21105/joss.11187, with the review public under the published paper.',
     period: '2026',
     link: {
       label: 'The review, in the open',
@@ -75,11 +75,11 @@ export const peerReview: ServiceEntry[] = [
     },
   },
   {
-    role: 'Reviewer, in progress',
+    role: 'Reviewer, paper published',
     org: 'JOSS: PySlyde',
     venue: 'Journal of Open Source Software',
     detail:
-      'A toolkit for preprocessing digital pathology whole-slide images, review opened 24 August 2026. One of three reviewers on it. The interesting part of this one is that the claims are about throughput and memory on slides too large to hold at once, which is the same question as everything else here in a different domain.',
+      'A toolkit for preprocessing digital pathology whole-slide images, review opened 24 August 2026. One of three reviewers on it. The interesting part of this one is that the claims are about throughput and memory on slides too large to hold at once, which is the same question as everything else here in a different domain. The paper was published on 9 December 2026 as doi:10.21105/joss.11196.',
     period: '2026',
     link: {
       label: 'The review, in the open',
@@ -87,7 +87,7 @@ export const peerReview: ServiceEntry[] = [
     },
   },
   {
-    role: 'Reviewer, in progress',
+    role: 'Reviewer, checklist complete',
     org: 'JOSS: Battflow',
     venue: 'Journal of Open Source Software',
     detail:
@@ -123,11 +123,11 @@ export const peerReview: ServiceEntry[] = [
     },
   },
   {
-    role: 'Reviewer, in progress',
+    role: 'Reviewer, paper published',
     org: 'JOSS: NN-Lite',
     venue: 'Journal of Open Source Software',
     detail:
-      'Automated benchmarking of PyTorch models on Android devices, review opened 16 October 2026, one of two reviewers. Directly next to the Android measurement work on this bench, which is exactly why the assignment landed here.',
+      'Automated benchmarking of PyTorch models on Android devices, review opened 16 October 2026, one of two reviewers. Directly next to the Android measurement work on this bench, which is exactly why the assignment landed here. The paper was published on 4 December 2026 as doi:10.21105/joss.11419.',
     period: '2026',
     link: {
       label: 'The review, in the open',

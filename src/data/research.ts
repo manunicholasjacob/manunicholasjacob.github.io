@@ -81,24 +81,15 @@ export const papers: Paper[] = [
     submitted: '2026-07-28',
     featured: true,
   },
-  {
-    id: 'energy-optimal',
-    title: 'Latency-Optimal Is Not Energy-Optimal',
-    claim:
-      'Running an edge SBC at maximum clock wastes roughly a fifth of the energy per inference, and the waste is core-stall energy rather than DRAM energy. That reverses the usual intuition.',
-    headline: '~20% energy wasted at max clock, with a deployable clock-selection policy',
-    // Declined at ACM TECS late Sep 2026 (read as a measurement report by
-    // the general pool); rebuilt on the referees' concrete list and submitted
-    // 27 Sep to SUSCOM's Energy-aware AI special issue (SUSCOM-D-26-03833).
-    venue: 'Sustainable Computing: Informatics and Systems',
-    venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Declined at ACM TECS, resubmitted 27 Sep 2026',
-    year: '2026',
-    topics: ['Energy', 'DVFS', 'Power telemetry'],
-    submitted: '2026-09-27',
-    featured: true,
-  },
+  /*
+   * 'energy-optimal' ("Latency-Optimal Is Not Energy-Optimal") removed 3 Dec
+   * 2026. Declined at ACM TECS (Sep) and at Elsevier SUSCOM (SUSCOM-D-26-03833,
+   * 3 Dec), then retired as a standalone paper: its valid July thread-axis data
+   * now appear inside the break-even paper. Its clock-axis result is not
+   * carried forward: the 1500 MHz power readings are an artifact (the
+   * break-even paper withdraws them) and 1800 MHz was never checked, so the
+   * "~20% at max clock" headline is not claimed anywhere on the site.
+   */
   {
     id: 'thermal-margin',
     title: 'When Thermal-Margin Control Helps and When It Hurts',
@@ -144,14 +135,20 @@ export const papers: Paper[] = [
     headline: 'Decode roofline R^2 = 0.98, unchanged on x86 at three times the bandwidth',
     // TC-2026-08-0905 declined 8 Sep 2026; TC bars modified versions, so the
     // paper is rehomed rather than revised for the same venue.
-    venue: 'IEEE Internet of Things Journal',
+    // IoT-75150-2026 (submitted 22 Sep 2026) declined by letter dated 4 Dec
+    // 2026; IoT-J also bars resubmission and any revision. Not under review
+    // anywhere; status is 'Declined' because no revision plan is recorded.
+    venue: 'Not under review',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Rebuilt after the TC decline, submitted 22 Sep 2026',
+    status: 'Declined',
+    dateline: 'Declined at the IEEE Internet of Things Journal, 4 Dec 2026',
     year: '2026',
     topics: ['LLM inference', 'KV cache', 'llama.cpp'],
     submitted: '2026-09-22',
     artifact: { repo: 'edge-llm-memory-wall', doi: '10.5281/zenodo.21844855' },
+    // Featured from 3 Dec 2026, replacing the retired energy paper, so the
+    // home-page grid keeps its anchor plus two cards.
+    featured: true,
   },
 
   {
@@ -164,10 +161,12 @@ export const papers: Paper[] = [
     claim:
       'LLM decode thread scaling measured on a hybrid-core i7-12700H and a Raspberry Pi 5. Oversubscription costs predictability rather than speed, and a controlled headroom experiment names the cause. Extends and revises the Letter-length version a reviewer asked to see grown up.',
     headline: 'Oversubscription costs predictability, not throughput',
-    venue: 'IEEE Trans. on Parallel and Distributed Systems',
+    // TPDS-2026-09-0986, declined 2 Dec 2026 (R1 major, R2 reject, R3 major).
+    // TPDS bars modified versions, so it is rehomed, not revised for TPDS.
+    venue: 'Not under review',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Extended after the CAL decline, submitted 23 Sep 2026',
+    status: 'Being revised',
+    dateline: 'Declined at IEEE TPDS, 2 Dec 2026',
     year: '2026',
     topics: ['LLM inference', 'Hybrid cores', 'Scheduling'],
     submitted: '2026-09-23',
