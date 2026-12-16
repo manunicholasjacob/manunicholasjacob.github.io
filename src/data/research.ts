@@ -193,6 +193,59 @@ export const papers: Paper[] = [
     topics: ['LLM inference', 'Edge deployment', 'Invited special issue'],
     submitted: '2026-08-17',
   },
+  {
+    // Paper 2. Declined at IEEE CAL (23 Sep) and Wiley CCPE (29 Sep); not
+    // selected for review at MLSys 2027 (#381, 19 Nov), which is why it was
+    // withheld from this list while that double-blind review ran. Revised and
+    // submitted to Springer The Journal of Supercomputing 15 Dec 2026
+    // (submission id f52eee1a; journal manuscript number to follow).
+    id: 'gpu-repro',
+    title: 'Profiling Inference on a Consumer Laptop GPU: Run Order, Temperature Gating and SM Clock State',
+    claim:
+      'Several run protocols on an RTX 3050 Laptop GPU, from a blocked sweep to randomized orders with and without temperature or clock gating. In a blocked sweep, which model is measured is tied to when it runs; within one configuration, latency tracked the SM clock in the July campaign, more weakly in November and not at all in the overnight arms.',
+    headline: 'The run protocol decides what a laptop-GPU latency number measures',
+    venue: 'The Journal of Supercomputing',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 15 Dec 2026',
+    year: '2026',
+    topics: ['GPU', 'Methodology', 'Reproducibility'],
+    submitted: '2026-12-15',
+  },
+  {
+    // Intel4EC 2027, an IPDPS 2027 workshop (single-blind). Linklings
+    // ws_intel101, submitted 16 Dec 2026; updatable until 15 Jan 2027 AoE.
+    id: 'phone-state',
+    title: 'Idle and Charging Is the Worst Time to Measure: Hidden Device State in On-Phone LLM Inference Benchmarks',
+    claim:
+      'Phones are usually benchmarked plugged in and idle, which is exactly when Android compiles installed apps in the background. On a Galaxy M21 that cut the measured memory ceiling by about a third while the usual scatter check still accepted the run. Includes a protocol that checks for a quiet device and records device state around each measurement.',
+    headline: 'Background compilation cut the measured memory ceiling by about a third',
+    venue: 'Intel4EC 2027, IPDPS workshop',
+    venueTier: 'Workshop',
+    status: 'Under review',
+    dateline: 'Submitted 16 Dec 2026',
+    year: '2026',
+    topics: ['Mobile', 'Benchmarking', 'LLM inference'],
+    submitted: '2026-12-16',
+  },
+  {
+    // iWAPT 2027, an IPDPS 2027 workshop (single-blind). Linklings
+    // ws_iwapt101, submitted 16 Dec 2026. Records in barrier-spin-crossover
+    // v1.1.0; the paper cites the concept DOI below.
+    id: 'barrier-spin',
+    title: 'No Constant Fits: The Asymmetric Cost of a Barrier Spin Bound in CPU LLM Inference',
+    claim:
+      'Runtimes such as llama.cpp hit a thread barrier after every graph operation, so the spin bound is paid many times per token. On a Raspberry Pi 5 no fixed bound wins both idle and under contention, and spinning too long costs about 12 times as much as spinning too little.',
+    headline: 'Under contention, long spins made decode up to 13x slower',
+    venue: 'iWAPT 2027, IPDPS workshop',
+    venueTier: 'Workshop',
+    status: 'Under review',
+    dateline: 'Submitted 16 Dec 2026',
+    year: '2026',
+    topics: ['Autotuning', 'LLM inference', 'Thread barriers'],
+    submitted: '2026-12-16',
+    artifact: { repo: 'barrier-spin-crossover', doi: '10.5281/zenodo.22163331' },
+  },
 
   /* ── Submission-ready, in queue order ───────────────────────────── */
   {
@@ -289,9 +342,9 @@ export const papers: Paper[] = [
     artifact: { repo: 'edge-format-tax', doi: '10.5281/zenodo.21938812' },
   },
   /*
-   * One manuscript is deliberately withheld from this list for now. Its
-   * status lives in the private portfolio tracker; do not add an entry here
-   * without checking that tracker first.
+   * Papers under double-blind review (three conference submissions as of
+   * 16 Dec 2026) are deliberately left off this list. Their status lives in
+   * the private portfolio tracker; do not add one here without checking it.
    */
 ];
 
