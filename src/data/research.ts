@@ -62,7 +62,8 @@ export const papers: Paper[] = [
   },
   {
     id: 'memory-wall',
-    title: 'The Memory Wall Governs Edge DNN Inference',
+    // Working title until Dec 2026: "The Memory Wall Governs Edge DNN Inference".
+    title: 'DNN Inference on a Raspberry Pi 5: Runtime, Thread Scaling, and Multi-Tenant Interference',
     claim:
       'Thread scaling, multi-tenant interference and INT8 speedups are not three separate phenomena. All three fall out of a single measured bandwidth ceiling.',
     headline: '20.5% leave-one-model-out prediction error across 9 CNNs and a ViT',
@@ -81,6 +82,7 @@ export const papers: Paper[] = [
     year: '2026',
     topics: ['Roofline', 'Memory bandwidth', 'Cortex-A76'],
     submitted: '2026-12-15',
+    artifact: { repo: 'pi5-dnn-inference-scaling', doi: '10.5281/zenodo.25277939' },
     featured: true,
   },
   /*
@@ -159,7 +161,7 @@ export const papers: Paper[] = [
     // Retitled from "The Hybrid-Core Decode Cliff" for the extended TPDS
     // version, whose controlled-headroom experiment revised the finding:
     // the cost of oversubscription is predictability, not throughput.
-    title: 'Use More Threads, Not Fewer',
+    title: 'How Many Threads for LLM Decode on an Edge CPU?',
     claim:
       'LLM decode thread scaling measured on a hybrid-core i7-12700H and a Raspberry Pi 5. Oversubscription costs predictability rather than speed, and a controlled headroom experiment names the cause. Extends and revises the Letter-length version a reviewer asked to see grown up.',
     headline: 'Oversubscription costs predictability, not throughput',
@@ -174,6 +176,7 @@ export const papers: Paper[] = [
     year: '2026',
     topics: ['LLM inference', 'Hybrid cores', 'Scheduling'],
     submitted: '2026-12-15',
+    artifact: { repo: 'edge-decode-thread-scaling', doi: '10.5281/zenodo.25277941' },
   },
   {
     // DTSI-2026-08-0079, submitted 17 Aug 2026, invited special issue.
@@ -269,7 +272,8 @@ export const papers: Paper[] = [
   },
   {
     id: 'llm-cold-start',
-    title: 'The Cold-Start Tax at the Edge of Language',
+    // Working title until Dec 2026: "The Cold-Start Tax at the Edge of Language".
+    title: 'Storage-Bound or Setup-Bound? Duty-Cycled Language-Model Wakes Near the Memory Capacity of an Edge Device',
     claim:
       'The wake transient for on-device LLMs, where the model is 50 to 100x larger than a CNN. A phase-level decomposition shows about a fifth of the tax is the loader rather than the storage device, and a purpose-built loader recovers it.',
     headline: 'A fifth of the LLM wake tax is software, and a better loader wins it back',
