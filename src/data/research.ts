@@ -179,7 +179,8 @@ export const papers: Paper[] = [
     // DTSI-2026-08-0079, submitted 17 Aug 2026, invited special issue.
     // Major Revisions Required, letter dated 14 Dec 2026 (not an acceptance):
     // rewrite and summary of changes due within five weeks, reviewed again.
-    // Revision submitted on IEEE REX 16 Dec 2026 (Revision 1); back in review.
+    // Revision submitted on IEEE REX 15 Dec 2026 (Revision 1; confirmation
+    // email dated 15-Dec-2026); back in review.
     id: 'four-walls',
     title: 'Four Walls Before Hello: Deploying LLMs at the Edge',
     claim:
@@ -188,7 +189,7 @@ export const papers: Paper[] = [
     venue: 'IEEE Design & Test',
     venueTier: 'Journal',
     status: 'Under review',
-    dateline: 'Revision submitted 16 Dec 2026',
+    dateline: 'Revision submitted 15 Dec 2026',
     year: '2026',
     topics: ['LLM inference', 'Edge deployment', 'Invited special issue'],
     submitted: '2026-08-17',
@@ -274,13 +275,16 @@ export const papers: Paper[] = [
     headline: 'A fifth of the LLM wake tax is software, and a better loader wins it back',
     // TECS-2026-0241, submitted 17 Aug 2026. Venue moved from IEEE IoT-J.
     // Declined 21 Oct 2026. Revised and submitted to Elsevier JSA 16 Dec
-    // 2026 (JSA-D-26-03170); desk-rejected the same day for novelty. Being
-    // transferred to another Elsevier journal.
-    venue: 'Not under review',
+    // 2026 (JSA-D-26-03170); desk-rejected the same day for novelty, then
+    // submitted the same day to Elsevier Microprocessors and Microsystems
+    // through the Elsevier transfer service (MICPRO-D-26-01308) under the
+    // title "Storage-Bound or Setup-Bound? Duty-Cycled Language-Model Wakes
+    // Near the Memory Capacity of an Edge Device".
+    venue: 'Microprocessors and Microsystems',
     venueTier: 'Journal',
-    status: 'Being revised',
-    dateline: 'Desk-rejected at the Journal of Systems Architecture, 16 Dec 2026',
-    submitted: '2026-08-17',
+    status: 'Under review',
+    dateline: 'Submitted 16 Dec 2026',
+    submitted: '2026-12-16',
     year: '2026',
     topics: ['LLM inference', 'Duty cycling', 'Storage'],
   },
@@ -312,7 +316,7 @@ export const papers: Paper[] = [
     // declined 5 Sep with one strongly positive review; the regular-paper
     // version answers the other two.
     // Declined 20 Nov 2026. Revised and submitted to IEEE TSUSC 16 Dec 2026
-    // (manuscript ID to come by email); records in v2.1.0,
+    // (TSUSC-2026-12-0436); records in v2.1.0,
     // 10.5281/zenodo.25260068.
     venue: 'IEEE Transactions on Sustainable Computing',
     venueTier: 'Journal',
