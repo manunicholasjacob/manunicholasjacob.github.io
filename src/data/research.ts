@@ -71,14 +71,16 @@ export const papers: Paper[] = [
       ['Silicon', 'Arm Cortex-A76, revalidated on x86'],
       ['Instrumentation', 'perf counters + PMIC power'],
     ],
-    // TECS-2026-0220, declined 11 Nov 2026 (three referees). Being revised.
-    venue: 'Not under review',
+    // TECS-2026-0220, declined 11 Nov 2026 (three referees). Revised and
+    // submitted to Springer Cluster Computing 15 Dec 2026; resubmitted
+    // 16 Dec after the technical check (contact details only).
+    venue: 'Cluster Computing',
     venueTier: 'Journal',
-    status: 'Being revised',
-    dateline: 'Declined at ACM TECS, 11 Nov 2026',
+    status: 'Under review',
+    dateline: 'Submitted 15 Dec 2026',
     year: '2026',
     topics: ['Roofline', 'Memory bandwidth', 'Cortex-A76'],
-    submitted: '2026-07-28',
+    submitted: '2026-12-15',
     featured: true,
   },
   /*
@@ -162,17 +164,22 @@ export const papers: Paper[] = [
       'LLM decode thread scaling measured on a hybrid-core i7-12700H and a Raspberry Pi 5. Oversubscription costs predictability rather than speed, and a controlled headroom experiment names the cause. Extends and revises the Letter-length version a reviewer asked to see grown up.',
     headline: 'Oversubscription costs predictability, not throughput',
     // TPDS-2026-09-0986, declined 2 Dec 2026 (R1 major, R2 reject, R3 major).
-    // TPDS bars modified versions, so it is rehomed, not revised for TPDS.
-    venue: 'Not under review',
+    // TPDS bars modified versions, so it was rehomed: JPDC-D-26-02776,
+    // submitted 15 Dec 2026 under the title "How Many Threads for LLM Decode
+    // on an Edge CPU?".
+    venue: 'Journal of Parallel and Distributed Computing',
     venueTier: 'Journal',
-    status: 'Being revised',
-    dateline: 'Declined at IEEE TPDS, 2 Dec 2026',
+    status: 'Under review',
+    dateline: 'Submitted 15 Dec 2026',
     year: '2026',
     topics: ['LLM inference', 'Hybrid cores', 'Scheduling'],
-    submitted: '2026-09-23',
+    submitted: '2026-12-15',
   },
   {
     // DTSI-2026-08-0079, submitted 17 Aug 2026, invited special issue.
+    // Major Revisions Required, letter dated 14 Dec 2026 (not an acceptance):
+    // rewrite and summary of changes due within five weeks, reviewed again.
+    // Revision submitted on IEEE REX 16 Dec 2026 (Revision 1); back in review.
     id: 'four-walls',
     title: 'Four Walls Before Hello: Deploying LLMs at the Edge',
     claim:
@@ -181,7 +188,7 @@ export const papers: Paper[] = [
     venue: 'IEEE Design & Test',
     venueTier: 'Journal',
     status: 'Under review',
-    dateline: 'Submitted 17 Aug 2026',
+    dateline: 'Revision submitted 16 Dec 2026',
     year: '2026',
     topics: ['LLM inference', 'Edge deployment', 'Invited special issue'],
     submitted: '2026-08-17',
@@ -196,14 +203,15 @@ export const papers: Paper[] = [
     headline: 'Quantization compresses the exit ladder from 20.6x to 6.9x',
     /* Rebuilt around a measured state-of-the-art baseline, then submitted to
        IEEE TETC (Technical Track 5) on 18 Oct 2026; manuscript ID pending. */
-    // TETC-2026-10-0573, desk rejected 18 Nov 2026. Being revised.
-    venue: 'Not under review',
+    // TETC-2026-10-0573, desk rejected 18 Nov 2026. Revised and submitted to
+    // the Springer Journal of Signal Processing Systems 15 Dec 2026.
+    venue: 'Journal of Signal Processing Systems',
     venueTier: 'Journal',
-    status: 'Being revised',
-    dateline: 'Desk-rejected at IEEE TETC, 18 Nov 2026',
+    status: 'Under review',
+    dateline: 'Submitted 15 Dec 2026',
     year: '2026',
     topics: ['Anytime inference', 'SLO', 'Thermal'],
-    submitted: '2026-10-18',
+    submitted: '2026-12-15',
   },
   {
     id: 'llm-cold-start',
@@ -212,11 +220,13 @@ export const papers: Paper[] = [
       'The wake transient for on-device LLMs, where the model is 50 to 100x larger than a CNN. A phase-level decomposition shows about a fifth of the tax is the loader rather than the storage device, and a purpose-built loader recovers it.',
     headline: 'A fifth of the LLM wake tax is software, and a better loader wins it back',
     // TECS-2026-0241, submitted 17 Aug 2026. Venue moved from IEEE IoT-J.
-    // Declined 21 Oct 2026. Being revised.
+    // Declined 21 Oct 2026. Revised and submitted to Elsevier JSA 16 Dec
+    // 2026 (JSA-D-26-03170); desk-rejected the same day for novelty. Being
+    // transferred to another Elsevier journal.
     venue: 'Not under review',
     venueTier: 'Journal',
     status: 'Being revised',
-    dateline: 'Declined at ACM TECS, 21 Oct 2026',
+    dateline: 'Desk-rejected at the Journal of Systems Architecture, 16 Dec 2026',
     submitted: '2026-08-17',
     year: '2026',
     topics: ['LLM inference', 'Duty cycling', 'Storage'],
@@ -248,29 +258,32 @@ export const papers: Paper[] = [
     // TC-2026-09-1048, received 7 Sep 2026. The CAL Letter (0285) was
     // declined 5 Sep with one strongly positive review; the regular-paper
     // version answers the other two.
-    // Declined 20 Nov 2026. Being revised for another venue.
-    venue: 'Not under review',
+    // Declined 20 Nov 2026. Revised and submitted to IEEE TSUSC 16 Dec 2026
+    // (manuscript ID to come by email); records in v2.1.0,
+    // 10.5281/zenodo.25260068.
+    venue: 'IEEE Transactions on Sustainable Computing',
     venueTier: 'Journal',
-    status: 'Being revised',
-    dateline: 'Declined at IEEE TC, 20 Nov 2026',
-    submitted: '2026-09-06',
+    status: 'Under review',
+    dateline: 'Submitted 16 Dec 2026',
+    submitted: '2026-12-16',
     year: '2026',
     topics: ['Energy', 'Multithreading', 'Parallelism'],
     // Artifact went public after submission, so the manuscript does not cite it.
     artifact: { repo: 'edge-breakeven-speedup', doi: '10.5281/zenodo.21987261' },
   },
   {
-    // hotmobile27.hotcrp.com submission 13, 22 Sep 2026. Notification 16 Dec.
+    // hotmobile27.hotcrp.com submission 13, 22 Sep 2026. Not accepted,
+    // 15 Dec 2026 (no bar stated); being ported for another venue.
     id: 'format-tax',
     title: 'Your Quantization Format Is Not Free',
     claim:
-      'Controlled measurements of GGUF quantization formats on three CPU microarchitectures. At small model sizes a format label predicts poorly what the file actually contains, and the community-default format pays a measurable cost. Full numbers after the review concludes.',
+      'Controlled measurements of GGUF quantization formats on three CPU microarchitectures. At small model sizes a format label predicts poorly what the file actually contains, and the community-default format pays a measurable cost. Full numbers will follow with the revised paper.',
     headline: 'What a format label does and does not tell you',
-    venue: 'HotMobile 2027',
+    venue: 'Not under review',
     venueTier: 'Workshop',
-    status: 'Under review',
-    dateline: 'Submitted 22 Sep 2026',
-    year: '2027',
+    status: 'Being revised',
+    dateline: 'Declined at HotMobile 2027, 15 Dec 2026',
+    year: '2026',
     topics: ['Quantization', 'GGUF', 'Energy'],
     submitted: '2026-09-22',
     artifact: { repo: 'edge-format-tax', doi: '10.5281/zenodo.21938812' },
