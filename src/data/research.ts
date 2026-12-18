@@ -65,10 +65,10 @@ export const papers: Paper[] = [
     // Working title until Dec 2026: "The Memory Wall Governs Edge DNN Inference".
     title: 'DNN Inference on a Raspberry Pi 5: Runtime, Thread Scaling, and Multi-Tenant Interference',
     claim:
-      'Thread scaling, multi-tenant interference and INT8 speedups are not three separate phenomena. All three fall out of a single measured bandwidth ceiling.',
-    headline: '20.5% leave-one-model-out prediction error across 9 CNNs and a ViT',
+      'A calibrated hardware-counter proxy shows that solo workloads use only a fraction of the measured DRAM read ceiling. Under co-location, per-inference DRAM traffic rises substantially and aggregate throughput falls when a fourth tenant is added.',
+    headline: 'Co-location raises per-inference DRAM traffic; a fourth tenant lowers total throughput',
     facts: [
-      ['Models', '9 CNNs + 1 ViT'],
+      ['Models', '8 CNNs + ViT-Base/16 + DistilBERT'],
       ['Silicon', 'Arm Cortex-A76, revalidated on x86'],
       ['Instrumentation', 'perf counters + PMIC power'],
     ],
@@ -159,12 +159,12 @@ export const papers: Paper[] = [
     // CAL-2026-08-0286, submitted 17 Aug 2026.
     id: 'hybrid-core',
     // Retitled from "The Hybrid-Core Decode Cliff" for the extended TPDS
-    // version, whose controlled-headroom experiment revised the finding:
-    // the cost of oversubscription is predictability, not throughput.
+    // version. The JPDC version withdraws the "predictability, not speed"
+    // claim, so the card follows its abstract.
     title: 'How Many Threads for LLM Decode on an Edge CPU?',
     claim:
-      'LLM decode thread scaling measured on a hybrid-core i7-12700H and a Raspberry Pi 5. Oversubscription costs predictability rather than speed, and a controlled headroom experiment names the cause. Extends and revises the Letter-length version a reviewer asked to see grown up.',
-    headline: 'Oversubscription costs predictability, not throughput',
+      'LLM decode thread scaling with llama.cpp on a hybrid-core i7-12700H laptop and a Raspberry Pi 5. Repeated sequential sweeps did not agree on the peak thread count; under a randomized protocol, unpinned decode of a 0.5B model peaked at 16 of the 20 logical processors. Randomizing the order of thread counts and timing every cell made the laptop results repeatable.',
+    headline: 'Randomized sweeps make thread-count results repeatable',
     // TPDS-2026-09-0986, declined 2 Dec 2026 (R1 major, R2 reject, R3 major).
     // TPDS bars modified versions, so it was rehomed: JPDC-D-26-02776,
     // submitted 15 Dec 2026 under the title "How Many Threads for LLM Decode
@@ -275,8 +275,8 @@ export const papers: Paper[] = [
     // Working title until Dec 2026: "The Cold-Start Tax at the Edge of Language".
     title: 'Storage-Bound or Setup-Bound? Duty-Cycled Language-Model Wakes Near the Memory Capacity of an Edge Device',
     claim:
-      'The wake transient for on-device LLMs, where the model is 50 to 100x larger than a CNN. A phase-level decomposition shows about a fifth of the tax is the loader rather than the storage device, and a purpose-built loader recovers it.',
-    headline: 'A fifth of the LLM wake tax is software, and a better loader wins it back',
+      'Starting a language model on demand on a 2 GiB Raspberry Pi 5. While peak memory demand fits, a cold wake takes about the warm-wake time plus the time to read the model file near the card\'s sequential bandwidth. Disabling weight repacking when predicted demand exceeds available memory cuts cold time-to-first-token by 43 to 70%.',
+    headline: 'Disabling repacking when memory is short cuts cold time-to-first-token by 43 to 70%',
     // TECS-2026-0241, submitted 17 Aug 2026. Venue moved from IEEE IoT-J.
     // Declined 21 Oct 2026. Revised and submitted to Elsevier JSA 16 Dec
     // 2026 (JSA-D-26-03170); desk-rejected the same day for novelty, then
@@ -334,19 +334,20 @@ export const papers: Paper[] = [
   },
   {
     // hotmobile27.hotcrp.com submission 13, 22 Sep 2026. Not accepted,
-    // 15 Dec 2026 (no bar stated); being ported for another venue.
+    // 15 Dec 2026 (no bar stated). Submitted to PAISE 2027 (IPDPS workshop)
+    // 18 Dec 2026, Linklings ws_paise101.
     id: 'format-tax',
     title: 'Your Quantization Format Is Not Free',
     claim:
-      'Controlled measurements of GGUF quantization formats on three CPU microarchitectures. At small model sizes a format label predicts poorly what the file actually contains, and the community-default format pays a measurable cost. Full numbers will follow with the revised paper.',
+      'Controlled measurements of GGUF quantization formats on three CPU microarchitectures. At small model sizes a format label predicts poorly what the file actually contains, and the community-default format pays a measurable cost.',
     headline: 'What a format label does and does not tell you',
-    venue: 'Not under review',
+    venue: 'PAISE 2027 (IPDPS workshop)',
     venueTier: 'Workshop',
-    status: 'Being revised',
-    dateline: 'Declined at HotMobile 2027, 15 Dec 2026',
+    status: 'Under review',
+    dateline: 'Submitted 18 Dec 2026',
     year: '2026',
     topics: ['Quantization', 'GGUF', 'Energy'],
-    submitted: '2026-09-22',
+    submitted: '2026-12-18',
     artifact: { repo: 'edge-format-tax', doi: '10.5281/zenodo.21938812' },
   },
   /*
