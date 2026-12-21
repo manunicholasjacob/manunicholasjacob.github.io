@@ -364,6 +364,8 @@ export type Upstream = {
   /** Merged ones lead the list. Verified against the GitHub API before listing. */
   /** Full card on /projects; the one-PR repos render in the ledger. */
   featured?: boolean;
+  /** Where the merged work now lives or is used, each checked at the source. */
+  links?: { label: string; href: string }[];
   prs: { number: number; title: string; url: string; merged?: boolean }[];
 };
 
@@ -418,6 +420,7 @@ export const upstream: Upstream[] = [
         number: 1474,
         title: 'fix(gpu-telemetry): keep DCGM endpoint credentials out of records, status and logs',
         url: 'https://github.com/ai-dynamo/aiperf/pull/1474',
+        merged: true,
       },
       {
         number: 1437,
@@ -429,16 +432,6 @@ export const upstream: Upstream[] = [
         title: 'fix(telemetry): read the DCGM hostname label',
         url: 'https://github.com/ai-dynamo/aiperf/pull/1438',
         merged: true,
-      },
-      {
-        number: 1342,
-        title: 'docs(list-metric-aggregation): std uses Welford, not a naive pass',
-        url: 'https://github.com/ai-dynamo/aiperf/pull/1342',
-      },
-      {
-        number: 1526,
-        title: 'docs: clarify that the prefill phase in effective-vs-active metrics is the client-observed TTFT window',
-        url: 'https://github.com/ai-dynamo/aiperf/pull/1526',
       },
     ],
   },
@@ -492,6 +485,7 @@ export const upstream: Upstream[] = [
         number: 2013,
         title: 'fix(detectors): pass response text to the Refusal judge',
         url: 'https://github.com/NVIDIA/garak/pull/2013',
+        merged: true,
       },
       {
         number: 2030,
@@ -514,7 +508,17 @@ export const upstream: Upstream[] = [
     project: 'Arm Learning Paths',
     featured: true,
     org: 'ArmDeveloperEcosystem',
-    why: "Arm's official developer tutorials. Two new Learning Paths: measuring whether LLM decode is memory-bound on an Arm CPU, and measuring llama.cpp energy per token on a Raspberry Pi 5 from the on-board PMIC.",
+    why: "Arm's official developer tutorials. Two new Learning Paths, both published on learn.arm.com with an author credit: measuring whether LLM decode is memory-bound on an Arm CPU, and measuring llama.cpp energy per token on a Raspberry Pi 5 from the on-board PMIC.",
+    links: [
+      {
+        label: 'Measure LLM decode bandwidth limits on Arm with llama-roofline',
+        href: 'https://learn.arm.com/learning-paths/cross-platform/llm-decode-roofline/',
+      },
+      {
+        label: 'Measure llama.cpp energy per token on a Raspberry Pi 5',
+        href: 'https://learn.arm.com/learning-paths/cross-platform/rpi5-energy-per-token/',
+      },
+    ],
     prs: [
       {
         number: 3848,
@@ -538,13 +542,46 @@ export const upstream: Upstream[] = [
   },
   {
     project: 'go-nvml',
+    featured: true,
     org: 'NVIDIA',
-    why: "NVIDIA's official Go bindings for NVML. The supported memory and graphics clock lists now actually come back to the caller.",
+    why: "NVIDIA's official Go bindings for NVML. The supported memory and graphics clock lists now actually come back to the caller, and the NVIDIA GPU Operator's GPU-settings code on its main branch calls both functions.",
+    links: [
+      {
+        label: 'GPU Operator, main branch: the two calls',
+        href: 'https://github.com/NVIDIA/gpu-operator/blob/main/internal/gpuconfig/apply/nvmllib/nvmllib.go',
+      },
+    ],
     prs: [
       {
         number: 216,
         title: 'nvml: return the clock lists from GetSupportedMemoryClocks and GetSupportedGraphicsClocks',
         url: 'https://github.com/NVIDIA/go-nvml/pull/216',
+        merged: true,
+      },
+    ],
+  },
+  {
+    project: 'nvbench',
+    org: 'NVIDIA',
+    why: "NVIDIA's CUDA kernel benchmarking library. A benchmark axis over a scoped enum now compiles without the optional type-strings macro, as the library's own example says it should.",
+    prs: [
+      {
+        number: 489,
+        title: 'Fix default type_strings for enum class without NVBENCH_DECLARE_ENUM_TYPE_STRINGS',
+        url: 'https://github.com/NVIDIA/nvbench/pull/489',
+        merged: true,
+      },
+    ],
+  },
+  {
+    project: 'pyperf',
+    org: 'psf',
+    why: "The Python Software Foundation's benchmarking toolkit. Run metadata now records the Linux cgroup CPU quota, so a result taken in a container says what it ran under.",
+    prs: [
+      {
+        number: 265,
+        title: 'metadata: add cpu_quota (Linux cgroup CPU bandwidth limit)',
+        url: 'https://github.com/psf/pyperf/pull/265',
         merged: true,
       },
     ],
@@ -597,6 +634,19 @@ export const upstream: Upstream[] = [
         number: 1729,
         title: 'docs: add guide for the K3s embedded registry mirror (Spegel)',
         url: 'https://github.com/k3d-io/k3d/pull/1729',
+        merged: true,
+      },
+    ],
+  },
+  {
+    project: 'pi-overvolt',
+    org: 'geerlingguy',
+    why: 'Raspberry Pi overvolting scripts. The stats script now reports the PMIC-measured core voltage next to the requested one.',
+    prs: [
+      {
+        number: 10,
+        title: 'stats.sh: report PMIC VDD_CORE voltage alongside the requested voltage (fixes #2)',
+        url: 'https://github.com/geerlingguy/pi-overvolt/pull/10',
         merged: true,
       },
     ],

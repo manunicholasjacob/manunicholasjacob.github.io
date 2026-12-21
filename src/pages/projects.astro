@@ -61,6 +61,7 @@ const gridFor = (n: number) =>
 
 const mergedPrs = upstream.reduce((n, u) => n + u.prs.filter((p) => p.merged).length, 0);
 const openPrs = upstream.reduce((n, u) => n + u.prs.filter((p) => !p.merged).length, 0);
+const mergedProjects = upstream.filter((u) => u.prs.some((p) => p.merged)).length;
 const headerMeta = [
   ['Repositories', String(repos.length)],
   ['Archived DOIs', String(repos.filter((r) => r.doi).length + 1)],
@@ -304,7 +305,7 @@ const headerMeta = [
     id="upstream"
     class="scroll-mt-24"
     heading="Contributions to the infrastructure itself."
-    lede="Contributions to the projects this research already depends on. Root-cause habits transfer: read the failing system, isolate the fault, fix the cause rather than the symptom."
+    lede={`Contributions to the projects this research already depends on: ${mergedPrs} merged pull requests into ${mergedProjects} outside projects, excluding journal-review repairs and list additions. Root-cause habits transfer: read the failing system, isolate the fault, fix the cause rather than the symptom.`}
   >
     <div class="grid gap-px border border-[var(--hairline)] bg-[var(--hairline)] lg:grid-cols-2">
       {
@@ -323,6 +324,22 @@ const headerMeta = [
                 </span>
               </div>
               <p class="mt-3 text-sm leading-relaxed text-[var(--fg-muted)]">{u.why}</p>
+              {u.links && (
+                <ul class="mt-4 space-y-1.5">
+                  {u.links.map((l) => (
+                    <li>
+                      <a
+                        href={l.href}
+                        target="_blank"
+                        rel="noopener"
+                        class="font-mono text-[0.6875rem] tracking-[0.06em] text-[var(--accent)] underline underline-offset-4 hover:no-underline"
+                      >
+                        {l.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
               <ul class="mt-5 space-y-2.5 border-t border-[var(--hairline)] pt-5">
                 {u.prs.map((pr) => (
                   <li>
@@ -387,6 +404,11 @@ const headerMeta = [
                   >
                     #{pr.number}
                     {pr.merged ? ' · merged' : ''}
+                  </a>
+                ))}
+                {u.links?.map((l) => (
+                  <a href={l.href} target="_blank" rel="noopener" class="tag transition-colors hover:text-[var(--accent)]">
+                    {l.label}
                   </a>
                 ))}
               </span>

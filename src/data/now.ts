@@ -5,7 +5,7 @@
  * stale date is worse than no page. Keep entries to things genuinely active.
  */
 
-export const updated = '2026-12-16';
+export const updated = '2026-12-21';
 
 export type NowItem = {
   title: string;
@@ -29,7 +29,7 @@ export const current: NowItem[] = [
   {
     title: 'Embedded Vision Summit 2027: talk accepted',
     detail:
-      'Accepted in September. The slides are done. The summit runs 2 to 4 February 2027 in San Francisco.',
+      'Accepted in September: "Beyond FLOPs: What Really Governs Vision Inference on a Raspberry Pi 5", a 20-minute session. The slides are going through the summit\u2019s review rounds. The summit runs 2 to 4 February 2027 in San Francisco.',
     status: 'Accepted',
   },
   {
@@ -47,7 +47,7 @@ export const current: NowItem[] = [
   {
     title: 'Open-source contributions',
     detail:
-      "Thirty pull requests merged into other people's projects, across thirteen repositories: seven into ai-dynamo AIPerf, four into NVIDIA garak, three into Arm Learning Paths, six into nsEVDx during its JOSS review, two into pyslyde, and one each into NVIDIA go-nvml, NVIDIA nvbench, google/benchmark, psf/pyperf, mozilla-ai llamafile, raspberrypi/utils, k3d and geerlingguy/pi-overvolt. ML Systems Lab shipped 0.2.3. llama-roofline is on PyPI, and the quantized-GEMV kernel study is public: twelve CUDA kernels plus Triton, each measured against its own bandwidth roof on five NVIDIA GPUs. On 15 and 16 December three study repositories got new Zenodo releases with the records behind the new submissions.",
+      "In total, 22 merged pull requests into 11 outside projects, excluding journal-review repairs and list additions: seven into ai-dynamo AIPerf, four into NVIDIA garak, three into Arm Learning Paths, and one each into NVIDIA go-nvml, NVIDIA nvbench, google/benchmark, psf/pyperf, mozilla-ai llamafile, raspberrypi/utils, k3d and geerlingguy/pi-overvolt. Two of the Arm pull requests are new Learning Paths, now published on learn.arm.com with an author credit: Measure LLM decode bandwidth limits on Arm with llama-roofline, and Measure llama.cpp energy per token on a Raspberry Pi 5. NVIDIA GPU Operator code on its main branch now calls the two go-nvml clock-list functions that the go-nvml fix repaired. ML Systems Lab shipped 0.2.3. llama-roofline is on PyPI, and the quantized-GEMV kernel study is public: twelve CUDA kernels plus Triton, each measured against its own bandwidth roof on five NVIDIA GPUs. On 15 and 16 December three study repositories got new Zenodo releases with the records behind the new submissions.",
     status: 'In motion',
   },
   {
