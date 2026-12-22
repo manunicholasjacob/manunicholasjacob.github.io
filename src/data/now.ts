@@ -15,9 +15,9 @@ export type NowItem = {
 
 export const current: NowItem[] = [
   {
-    title: 'Fourteen manuscripts in review, none accepted yet',
+    title: 'Thirteen manuscripts in review, none accepted yet',
     detail:
-      'Eleven are at journals and three at workshops. Nine of them went out between 15 and 18 December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. One study was desk-rejected on 16 December and went to another journal the same day. The energy study is retired, and its valid measurements now sit inside the break-even study.',
+      'Ten are at journals and three at workshops. Nine of them went out between 15 and 18 December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. One study was desk-rejected on 16 December and went to another journal the same day. The energy study is retired, and its valid measurements now sit inside the break-even study. The thermal-margin study was declined at IEEE TMC on 21 December.',
     status: 'In review',
   },
   {

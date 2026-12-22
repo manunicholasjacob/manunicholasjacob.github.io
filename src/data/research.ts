@@ -103,11 +103,12 @@ export const papers: Paper[] = [
     // Declined at IEEE ESL (3 Sep) and IoT-J (7 Sep). Rebuilt in full with
     // matched baselines and open-loop arrivals; the rebuilt result is more
     // honest than the original headline was. IEEE TSUSC desk-rejected it on
-    // scope (10 Oct 2026); submitted to IEEE TMC on 16 Oct 2026.
-    venue: 'IEEE Transactions on Mobile Computing',
+    // scope (10 Oct 2026); submitted to IEEE TMC on 16 Oct 2026 and declined
+    // there 21 Dec 2026 (TMC-2026-10-4448, three reviews; TMC bars resubmission).
+    venue: 'Not under review',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Submitted 16 Oct 2026',
+    status: 'Declined',
+    dateline: 'Declined at IEEE Transactions on Mobile Computing, 21 Dec 2026',
     year: '2026',
     topics: ['Thermal', 'Control', 'Multi-tenant'],
     submitted: '2026-10-16',
