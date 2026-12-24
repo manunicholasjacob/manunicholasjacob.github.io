@@ -491,6 +491,7 @@ export const upstream: Upstream[] = [
         number: 2030,
         title: 'harnesses: skip falsy intents instead of registering them',
         url: 'https://github.com/NVIDIA/garak/pull/2030',
+        merged: true,
       },
       {
         number: 2031,

@@ -26,6 +26,19 @@ export type ServiceEntry = {
  */
 export const peerReview: ServiceEntry[] = [
   {
+    role: 'Program committee, reviews due February 2027',
+    org: 'LTB 2027',
+    venue: 'LTB 2027',
+    detail:
+      'The 15th International Workshop on Load Testing and Benchmarking of Software Systems, co-located with the ACM/SPEC International Conference on Performance Engineering (ICPE 2027). Added to the program committee by the workshop chair in December 2026; the review period runs 2 to 22 February 2027.',
+    link: {
+      label: 'The program committee',
+      href: 'https://ltb2027.github.io/',
+    },
+    period: '2027',
+    tag: 'Workshop',
+  },
+  {
     role: 'Artifact Evaluation Committee, reviews delivered',
     // The venue renamed for 2026: it is now the ACM SIGOPS Annual Technical
     // Conference, the continuation of USENIX ATC. The chair's invitation and

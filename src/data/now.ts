@@ -5,7 +5,7 @@
  * stale date is worse than no page. Keep entries to things genuinely active.
  */
 
-export const updated = '2026-12-21';
+export const updated = '2026-12-24';
 
 export type NowItem = {
   title: string;
@@ -15,9 +15,9 @@ export type NowItem = {
 
 export const current: NowItem[] = [
   {
-    title: 'Thirteen manuscripts in review, none accepted yet',
+    title: 'Eleven manuscripts in review, none accepted yet',
     detail:
-      'Ten are at journals and three at workshops. Nine of them went out between 15 and 18 December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. One study was desk-rejected on 16 December and went to another journal the same day. The energy study is retired, and its valid measurements now sit inside the break-even study. The thermal-margin study was declined at IEEE TMC on 21 December.',
+      'Eight are at journals and three at workshops. Eight of them went out between 15 and 18 December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. The energy study is retired, and its valid measurements now sit inside the break-even study. Three studies were declined in December: the thermal-margin study at IEEE TMC and the INT8 study at IEEE Embedded Systems Letters, both on 21 December, and the language-model wake study at Microprocessors and Microsystems on 23 December. All three are being revised for other journals.',
     status: 'In review',
   },
   {
@@ -27,9 +27,15 @@ export const current: NowItem[] = [
     status: 'Revising',
   },
   {
+    title: 'llama-roofline results covered by CNX Software and Adafruit',
+    detail:
+      'On 22 December 2026 CNX Software published "When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5", built on llama-roofline output from a Raspberry Pi 5 and linking the Arm Learning Path, and the Adafruit blog ran the same results the same day, crediting CNX Software.',
+    status: 'Published',
+  },
+  {
     title: 'Embedded Vision Summit 2027: talk accepted',
     detail:
-      'Accepted in September: "Beyond FLOPs: What Really Governs Vision Inference on a Raspberry Pi 5", a 20-minute session. The slides are going through the summit\u2019s review rounds. The summit runs 2 to 4 February 2027 in San Francisco.',
+      'Accepted in September: "Beyond FLOPs: What Really Governs Vision Inference on a Raspberry Pi 5", a 20-minute session. Final slides were delivered on 23 December. The summit runs 2 to 4 February 2027 in San Francisco.',
     status: 'Accepted',
   },
   {
@@ -47,7 +53,7 @@ export const current: NowItem[] = [
   {
     title: 'Open-source contributions',
     detail:
-      "In total, 22 merged pull requests into 11 outside projects, excluding journal-review repairs and list additions: seven into ai-dynamo AIPerf, four into NVIDIA garak, three into Arm Learning Paths, and one each into NVIDIA go-nvml, NVIDIA nvbench, google/benchmark, psf/pyperf, mozilla-ai llamafile, raspberrypi/utils, k3d and geerlingguy/pi-overvolt. Two of the Arm pull requests are new Learning Paths, now published on learn.arm.com with an author credit: Measure LLM decode bandwidth limits on Arm with llama-roofline, and Measure llama.cpp energy per token on a Raspberry Pi 5. NVIDIA GPU Operator code on its main branch now calls the two go-nvml clock-list functions that the go-nvml fix repaired. ML Systems Lab shipped 0.2.3. llama-roofline is on PyPI, and the quantized-GEMV kernel study is public: twelve CUDA kernels plus Triton, each measured against its own bandwidth roof on five NVIDIA GPUs. On 15 and 16 December three study repositories got new Zenodo releases with the records behind the new submissions.",
+      "In total, 23 merged pull requests into 11 outside projects, excluding journal-review repairs and list additions: seven into ai-dynamo AIPerf, five into NVIDIA garak, three into Arm Learning Paths, and one each into NVIDIA go-nvml, NVIDIA nvbench, google/benchmark, psf/pyperf, mozilla-ai llamafile, raspberrypi/utils, k3d and geerlingguy/pi-overvolt. Two of the Arm pull requests are new Learning Paths, now published on learn.arm.com with an author credit: Measure LLM decode bandwidth limits on Arm with llama-roofline, and Measure llama.cpp energy per token on a Raspberry Pi 5. NVIDIA GPU Operator code on its main branch now calls the two go-nvml clock-list functions that the go-nvml fix repaired. ML Systems Lab shipped 0.2.3. llama-roofline is on PyPI, and the quantized-GEMV kernel study is public: twelve CUDA kernels plus Triton, each measured against its own bandwidth roof on five NVIDIA GPUs. On 15 and 16 December three study repositories got new Zenodo releases with the records behind the new submissions.",
     status: 'In motion',
   },
   {

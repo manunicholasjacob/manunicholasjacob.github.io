@@ -284,11 +284,12 @@ export const papers: Paper[] = [
     // submitted the same day to Elsevier Microprocessors and Microsystems
     // through the Elsevier transfer service (MICPRO-D-26-01308) under the
     // title "Storage-Bound or Setup-Bound? Duty-Cycled Language-Model Wakes
-    // Near the Memory Capacity of an Edge Device".
-    venue: 'Microprocessors and Microsystems',
+    // Near the Memory Capacity of an Edge Device". Desk-rejected there
+    // 23 Dec 2026 (no bar stated); being rebuilt for another journal.
+    venue: 'Not under review',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Submitted 16 Dec 2026',
+    status: 'Declined',
+    dateline: 'Declined at Microprocessors and Microsystems, 23 Dec 2026',
     submitted: '2026-12-16',
     year: '2026',
     topics: ['LLM inference', 'Duty cycling', 'Storage'],
@@ -302,11 +303,12 @@ export const papers: Paper[] = [
     // within 5%). The old "about 18%" was the widest single pair, not the
     // typical one, so it overstated the representation effect.
     headline: 'Dynamic vs static: about 4x. The representation: a median 1.5%',
-    // IEEE-ESL-Aug-26-0653, submitted 17 Aug 2026.
-    venue: 'IEEE Embedded Systems Letters',
+    // IEEE-ESL-Aug-26-0653, submitted 17 Aug 2026; declined 21 Dec 2026
+    // (four reviews; no resubmission bar stated).
+    venue: 'Not under review',
     venueTier: 'Letters',
-    status: 'Under review',
-    dateline: 'Submitted 17 Aug 2026',
+    status: 'Declined',
+    dateline: 'Declined at IEEE Embedded Systems Letters, 21 Dec 2026',
     submitted: '2026-08-17',
     year: '2026',
     topics: ['Quantization', 'Cross-platform', 'ONNX Runtime'],

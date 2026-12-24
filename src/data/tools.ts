@@ -25,8 +25,9 @@ export type Tool = {
   usage: readonly (readonly [string, string])[];
   repo: string;
   pypi: string;
-  conceptDoi: string;
-  versionDoi: string;
+  /** Omitted until the first archived release; the page then cites the repository. */
+  conceptDoi?: string;
+  versionDoi?: string;
   license: string;
   python: string;
   writeup?: { title: string; href: string };
@@ -67,13 +68,25 @@ export const tools: Tool[] = [
         label: 'GGUF Inspector, in the browser',
         href: 'https://manunicholasjacob.com/llama-roofline/inspector.html',
       },
+      {
+        label: 'Arm Learning Path built on it',
+        href: 'https://learn.arm.com/learning-paths/cross-platform/llm-decode-roofline/',
+      },
+      {
+        label: 'Coverage: CNX Software, 22 Dec 2026',
+        href: 'https://www.cnx-software.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/',
+      },
+      {
+        label: 'Coverage: Adafruit blog, 22 Dec 2026',
+        href: 'https://blog.adafruit.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/',
+      },
     ],
   },
   {
     slug: 'ml-systems-lab',
     name: 'ML Systems Lab',
     command: 'mlsys',
-    version: '0.2.2',
+    version: '0.2.3',
     released: 'Oct 2026',
     oneLiner: 'Reproducible ML inference benchmarking across laptops, single-board computers and servers.',
     what:
@@ -88,10 +101,31 @@ export const tools: Tool[] = [
     repo: gh('ml-systems-lab'),
     pypi: 'https://pypi.org/project/ml-systems-lab/',
     conceptDoi: '10.5281/zenodo.21867055',
-    versionDoi: '10.5281/zenodo.23329333',
+    versionDoi: '10.5281/zenodo.23822450',
     license: 'MIT',
     python: '3.9+',
     writeup: { title: 'Kubernetes did not slow my benchmark down', href: '/writing/quota-not-the-container' },
     docs: `${gh('ml-systems-lab')}/tree/main/docs`,
+  },
+  {
+    slug: 'benchguard',
+    name: 'benchguard',
+    command: 'benchguard',
+    version: '0.2.0',
+    released: 'Dec 2026',
+    oneLiner: 'Decide whether a performance measurement was valid, and say why when it was not.',
+    what:
+      'benchguard samples the machine around a measurement, not before it, and fails the result when something moved that invalidates it: CPU quota throttling, a thread count above the quota, thermal throttling, major page faults, competing load, or an unpinned scaling governor. It ships as a library, a command-line wrapper, a pytest plugin and a GitHub Action, with no runtime dependencies.',
+    install: ['pip install benchguard', 'benchguard sample'],
+    usage: [
+      ['benchguard sample', 'what this machine can report'],
+      ['benchguard run --threads 4 -- ./my-benchmark', 'runs the command and exits 90 if the number is untrustworthy'],
+      ['uses: manunicholasjacob/benchguard@v0', 'the same gate as a GitHub Actions step'],
+    ],
+    repo: gh('benchguard'),
+    pypi: 'https://pypi.org/project/benchguard/',
+    license: 'MIT-0',
+    python: '3.9+',
+    docs: `${gh('benchguard')}/blob/main/docs/github-action.md`,
   },
 ];
