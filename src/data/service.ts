@@ -47,7 +47,7 @@ export const peerReview: ServiceEntry[] = [
     org: "ATC '26 (ACM SIGOPS)",
     venue: 'ACM SIGOPS ATC',
     detail:
-      "Invited by the committee chair, serving as an independent researcher, on the annual technical conference now run by ACM SIGOPS as the continuation of USENIX ATC, which CORE rates A under that name. The work is assessing submitted research artifacts for availability, functionality and reproducibility. Both assigned artifact reviews were delivered inside the window, on 27 September and 2 October 2026; the committee's badge decisions are the committee's, and are not claimed here.",
+      "Appointed by the committee chair after an open call, serving as an independent researcher, on the annual technical conference now run by ACM SIGOPS as the continuation of USENIX ATC, which CORE rates A under that name. The work is assessing submitted research artifacts for availability, functionality and reproducibility. Both assigned artifact reviews were delivered inside the window, on 27 September and 2 October 2026; the committee's badge decisions are the committee's, and are not claimed here.",
     link: {
       label: 'The committee roster',
       href: 'https://sysartifacts.github.io/atc2026/committee',
@@ -166,7 +166,7 @@ export const judging: ServiceEntry[] = [
   {
     role: 'Judge',
     org: 'HackTX, UT Austin',
-    detail: "Judging panel at UT Austin's flagship hackathon, 700+ hackers.",
+    detail: "Judging panel at HackTX, a student hackathon at UT Austin.",
     period: '2025',
   },
   {

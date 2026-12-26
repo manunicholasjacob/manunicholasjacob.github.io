@@ -180,7 +180,7 @@ export const papers: Paper[] = [
     artifact: { repo: 'edge-decode-thread-scaling', doi: '10.5281/zenodo.25277941' },
   },
   {
-    // DTSI-2026-08-0079, submitted 17 Aug 2026, invited special issue.
+    // DTSI-2026-08-0079, submitted 17 Aug 2026, special issue.
     // Major Revisions Required, letter dated 14 Dec 2026 (not an acceptance):
     // rewrite and summary of changes due within five weeks, reviewed again.
     // Revision submitted on IEEE REX 15 Dec 2026 (Revision 1; confirmation
@@ -195,7 +195,7 @@ export const papers: Paper[] = [
     status: 'Under review',
     dateline: 'Revision submitted 15 Dec 2026',
     year: '2026',
-    topics: ['LLM inference', 'Edge deployment', 'Invited special issue'],
+    topics: ['LLM inference', 'Edge deployment', 'Special issue'],
     submitted: '2026-08-17',
   },
   {
