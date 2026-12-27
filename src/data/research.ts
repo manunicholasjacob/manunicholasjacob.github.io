@@ -74,11 +74,13 @@ export const papers: Paper[] = [
     ],
     // TECS-2026-0220, declined 11 Nov 2026 (three referees). Revised and
     // submitted to Springer Cluster Computing 15 Dec 2026; resubmitted
-    // 16 Dec after the technical check (contact details only).
+    // 16 Dec after the technical check (contact details only). Returned again
+    // 21 Dec for a contact detail; resubmit when the journal's site is back,
+    // then set status to 'Under review'.
     venue: 'Cluster Computing',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Submitted 15 Dec 2026',
+    status: 'Being resubmitted',
+    dateline: 'Submitted 15 Dec 2026; returned 21 Dec for a contact detail',
     year: '2026',
     topics: ['Roofline', 'Memory bandwidth', 'Cortex-A76'],
     submitted: '2026-12-15',
@@ -389,16 +391,17 @@ export const papers: Paper[] = [
     artifact: { repo: 'llama-cpp-scoreboard-rows', doi: '10.5281/zenodo.25669121' },
   },
   {
-    // e-Informatica EISEJ-2026-0669, 27 Dec 2026.
+    // e-Informatica EISEJ-2026-0669, submitted and declined 27 Dec 2026 (no
+    // reason given).
     id: 'ci-panels',
     title: 'Merged Without Running the Workflows: Approval-Held GitHub Actions in Merged Pull Requests',
     claim:
       'GitHub can hold a workflow until a maintainer approves it, and a held workflow adds nothing to the checks panel. In a pre-registered sample of 485 merged pull requests from 134 repositories, an exploratory estimate puts 0.8% as merged with a workflow that never ran and no failure shown (95% interval 0.2 to 2.0%).',
     headline: 'An empty checks panel is not evidence that the checks passed',
-    venue: 'e-Informatica Software Engineering Journal',
+    venue: 'Not under review',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Submitted 27 Dec 2026',
+    status: 'Declined',
+    dateline: 'Declined at e-Informatica Software Engineering Journal, 27 Dec 2026',
     year: '2026',
     topics: ['Continuous integration', 'GitHub Actions', 'Mining repositories'],
     submitted: '2026-12-27',

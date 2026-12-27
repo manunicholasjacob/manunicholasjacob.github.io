@@ -15,9 +15,9 @@ export type NowItem = {
 
 export const current: NowItem[] = [
   {
-    title: 'Sixteen manuscripts in review, none accepted yet',
+    title: 'Fourteen manuscripts on this site in review, none accepted yet',
     detail:
-      'Thirteen are at journals and three at workshops. Five went out on 27 December: two to the Journal of Data-centric Machine Learning Research, and one each to Performance Evaluation, Pervasive and Mobile Computing, and e-Informatica. The Performance Evaluation and Pervasive and Mobile Computing papers are the thermal-margin and language-model wake studies, rebuilt after they were declined elsewhere in December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. The INT8 study was declined at IEEE Embedded Systems Letters on 21 December and is being rebuilt.',
+      'Eleven are at journals and three at workshops. Four of them went out on 27 December: two to the Journal of Data-centric Machine Learning Research, and one each to Performance Evaluation and Pervasive and Mobile Computing. The Performance Evaluation and Pervasive and Mobile Computing papers are the thermal-margin and language-model wake studies, rebuilt after they were declined elsewhere in December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. The continuous-integration study was declined at e-Informatica on 27 December. The INT8 study was declined at IEEE Embedded Systems Letters on 21 December and is being rebuilt.',
     status: 'In review',
   },
   {
