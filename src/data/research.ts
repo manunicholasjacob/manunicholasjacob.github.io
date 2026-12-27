@@ -96,22 +96,24 @@ export const papers: Paper[] = [
    */
   {
     id: 'thermal-margin',
-    title: 'When Thermal-Margin Control Helps and When It Hurts',
+    title: 'A Thermal Cap Is a Queueing Decision: Request Dropping, Clock Limits and CPU Quotas for Multi-Tenant Inference on a Raspberry Pi 5',
     claim:
-      'An honest operating-regime study of convex thermal allocation for multi-tenant edge inference, including the regimes where the controller is the wrong answer.',
-    headline: 'Maps the regime boundary rather than claiming a universal win',
+      'Several inference models share a Raspberry Pi 5 under a temperature limit. At a tight cap and medium load, fixed-clock CPU quotas met no latency targets because delayed requests queued; rejecting some requests or dropping late ones kept answers on time. A convex allocator that set each model\u2019s share by demand did not beat an equal split.',
+    headline: 'Under a tight cap, reject excess requests or drop late ones; do not let throttled work queue',
     // Declined at IEEE ESL (3 Sep) and IoT-J (7 Sep). Rebuilt in full with
     // matched baselines and open-loop arrivals; the rebuilt result is more
     // honest than the original headline was. IEEE TSUSC desk-rejected it on
     // scope (10 Oct 2026); submitted to IEEE TMC on 16 Oct 2026 and declined
     // there 21 Dec 2026 (TMC-2026-10-4448, three reviews; TMC bars resubmission).
-    venue: 'Not under review',
+    // Rebuilt and submitted to Performance Evaluation 27 Dec 2026
+    // (PEVA-D-26-00713).
+    venue: 'Performance Evaluation',
     venueTier: 'Journal',
-    status: 'Declined',
-    dateline: 'Declined at IEEE Transactions on Mobile Computing, 21 Dec 2026',
+    status: 'Under review',
+    dateline: 'Submitted 27 Dec 2026',
     year: '2026',
     topics: ['Thermal', 'Control', 'Multi-tenant'],
-    submitted: '2026-10-16',
+    submitted: '2026-12-27',
     artifact: { repo: 'edge-thermal-margin-control', doi: '10.5281/zenodo.21844861' },
   },
   {
@@ -274,10 +276,10 @@ export const papers: Paper[] = [
   {
     id: 'llm-cold-start',
     // Working title until Dec 2026: "The Cold-Start Tax at the Edge of Language".
-    title: 'Storage-Bound or Setup-Bound? Duty-Cycled Language-Model Wakes Near the Memory Capacity of an Edge Device',
+    title: 'Storage-Bound or Setup-Bound? Cold Starts for On-Demand Language Models on a Small Device Near Its Memory Limit',
     claim:
-      'Starting a language model on demand on a 2 GiB Raspberry Pi 5. While peak memory demand fits, a cold wake takes about the warm-wake time plus the time to read the model file near the card\'s sequential bandwidth. Disabling weight repacking when predicted demand exceeds available memory cuts cold time-to-first-token by 43 to 70%.',
-    headline: 'Disabling repacking when memory is short cuts cold time-to-first-token by 43 to 70%',
+      'Starting a language model on demand on a 2 GiB Raspberry Pi 5. Serving the model file from RAM removes more than 99% of the gap between a cold and a warm start, so the wait is mostly the file transfer from the card. When memory is short, one llama.cpp default, weight repacking, more than triples the cold start of a 1.5B model without faster decoding on these cores.',
+    headline: 'One default setting can more than triple a cold start when memory is short',
     // TECS-2026-0241, submitted 17 Aug 2026. Venue moved from IEEE IoT-J.
     // Declined 21 Oct 2026. Revised and submitted to Elsevier JSA 16 Dec
     // 2026 (JSA-D-26-03170); desk-rejected the same day for novelty, then
@@ -285,12 +287,13 @@ export const papers: Paper[] = [
     // through the Elsevier transfer service (MICPRO-D-26-01308) under the
     // title "Storage-Bound or Setup-Bound? Duty-Cycled Language-Model Wakes
     // Near the Memory Capacity of an Edge Device". Desk-rejected there
-    // 23 Dec 2026 (no bar stated); being rebuilt for another journal.
-    venue: 'Not under review',
+    // 23 Dec 2026 (no bar stated); rebuilt and submitted to Pervasive and
+    // Mobile Computing 27 Dec 2026 (PMC-D-26-02737).
+    venue: 'Pervasive and Mobile Computing',
     venueTier: 'Journal',
-    status: 'Declined',
-    dateline: 'Declined at Microprocessors and Microsystems, 23 Dec 2026',
-    submitted: '2026-12-16',
+    status: 'Under review',
+    dateline: 'Submitted 27 Dec 2026',
+    submitted: '2026-12-27',
     year: '2026',
     topics: ['LLM inference', 'Duty cycling', 'Storage'],
   },
@@ -352,6 +355,54 @@ export const papers: Paper[] = [
     topics: ['Quantization', 'GGUF', 'Energy'],
     submitted: '2026-12-18',
     artifact: { repo: 'edge-format-tax', doi: '10.5281/zenodo.21938812' },
+  },
+  {
+    // DMLR submission 373 (OpenReview, single-blind), 27 Dec 2026.
+    id: 'arc-time-limits',
+    title: 'Lower Caps, Higher Costs: Replaying Per-Task Time Limits for a Solver That Trains at Test Time',
+    claim:
+      'A solver that trains on each puzzle before answering pays a fixed setup cost, about 200 seconds a task here. Replaying logged runs over all 120 public ARC-AGI-2 evaluation tasks shows that setting the per-task time limit too low costs more than setting it too high.',
+    headline: 'Half the best time limit keeps a median 0.66 of the credit; twice the limit keeps 0.92',
+    venue: 'Journal of Data-centric Machine Learning Research',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 27 Dec 2026',
+    year: '2026',
+    topics: ['Test-time compute', 'ARC-AGI-2', 'Pre-registration'],
+    submitted: '2026-12-27',
+    artifact: { repo: 'arc-twelve-hours', doi: '10.5281/zenodo.25685870' },
+  },
+  {
+    // DMLR submission 374 (OpenReview, single-blind), 27 Dec 2026.
+    id: 'speed-scoreboards',
+    title: 'Same Card, Different Number: Which Comparisons Does a Self-Reported LLM Speed Scoreboard Support?',
+    claim:
+      'Four public llama.cpp benchmark threads, 28 card and backend pairs, 79 people. Different people using the same card reported decode speeds with a median spread of 4% on CUDA, 6% on ROCm and 15% on Vulkan, so close results cannot show which card is faster.',
+    headline: 'Vulkan results within a tenth of each other contradict the wider ordering 43% of the time',
+    venue: 'Journal of Data-centric Machine Learning Research',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 27 Dec 2026',
+    year: '2026',
+    topics: ['Benchmarking', 'Data quality', 'llama.cpp'],
+    submitted: '2026-12-27',
+    artifact: { repo: 'llama-cpp-scoreboard-rows', doi: '10.5281/zenodo.25669121' },
+  },
+  {
+    // e-Informatica EISEJ-2026-0669, 27 Dec 2026.
+    id: 'ci-panels',
+    title: 'Merged Without Running the Workflows: Approval-Held GitHub Actions in Merged Pull Requests',
+    claim:
+      'GitHub can hold a workflow until a maintainer approves it, and a held workflow adds nothing to the checks panel. In a pre-registered sample of 485 merged pull requests from 134 repositories, an exploratory estimate puts 0.8% as merged with a workflow that never ran and no failure shown (95% interval 0.2 to 2.0%).',
+    headline: 'An empty checks panel is not evidence that the checks passed',
+    venue: 'e-Informatica Software Engineering Journal',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 27 Dec 2026',
+    year: '2026',
+    topics: ['Continuous integration', 'GitHub Actions', 'Mining repositories'],
+    submitted: '2026-12-27',
+    artifact: { repo: 'gh-ci-truth', doi: '10.5281/zenodo.25686781' },
   },
   /*
    * Papers under double-blind review (three conference submissions as of

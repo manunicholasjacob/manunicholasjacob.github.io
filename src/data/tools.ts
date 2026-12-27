@@ -111,7 +111,7 @@ export const tools: Tool[] = [
     slug: 'benchguard',
     name: 'benchguard',
     command: 'benchguard',
-    version: '0.2.0',
+    version: '0.2.1',
     released: 'Dec 2026',
     oneLiner: 'Decide whether a performance measurement was valid, and say why when it was not.',
     what:

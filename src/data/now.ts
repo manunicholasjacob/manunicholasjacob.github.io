@@ -5,7 +5,7 @@
  * stale date is worse than no page. Keep entries to things genuinely active.
  */
 
-export const updated = '2026-12-24';
+export const updated = '2026-12-27';
 
 export type NowItem = {
   title: string;
@@ -15,9 +15,9 @@ export type NowItem = {
 
 export const current: NowItem[] = [
   {
-    title: 'Eleven manuscripts in review, none accepted yet',
+    title: 'Sixteen manuscripts in review, none accepted yet',
     detail:
-      'Eight are at journals and three at workshops. Eight of them went out between 15 and 18 December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. The energy study is retired, and its valid measurements now sit inside the break-even study. Three studies were declined in December: the thermal-margin study at IEEE TMC and the INT8 study at IEEE Embedded Systems Letters, both on 21 December, and the language-model wake study at Microprocessors and Microsystems on 23 December. All three are being revised for other journals.',
+      'Thirteen are at journals and three at workshops. Five went out on 27 December: two to the Journal of Data-centric Machine Learning Research, and one each to Performance Evaluation, Pervasive and Mobile Computing, and e-Informatica. The Performance Evaluation and Pervasive and Mobile Computing papers are the thermal-margin and language-model wake studies, rebuilt after they were declined elsewhere in December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. The INT8 study was declined at IEEE Embedded Systems Letters on 21 December and is being rebuilt.',
     status: 'In review',
   },
   {
