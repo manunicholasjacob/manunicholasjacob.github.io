@@ -23,7 +23,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
 
 /** BibTeX for the artifact (the DOI-bearing, citable object). */
 const bibtex = (p: (typeof papers)[number]) =>
-  p.artifact
+  p.artifact?.doi
     ? [
         `@software{jacob_${p.id.replaceAll('-', '_')}_${p.year},`,
         `  author = {Jacob, Manu Nicholas},`,
@@ -192,22 +192,26 @@ const headerMeta = [
                 {p.artifact && (
                   <div class="mt-5 border-t border-[var(--hairline)] pt-4 lg:border-t-0 lg:pt-0">
                     <p class="label mb-2">Artifact</p>
-                    <a
-                      href={`${links.github}/${p.artifact.repo}`}
-                      target="_blank"
-                      rel="noopener"
-                      class="link-u inline-block py-1 font-mono text-[0.6875rem] break-all"
-                    >
-                      {p.artifact.repo} ↗
-                    </a>
-                    <a
-                      href={`https://doi.org/${p.artifact.doi}`}
-                      target="_blank"
-                      rel="noopener"
-                      class="link-u mt-0.5 inline-block py-1 font-mono text-[0.6875rem] break-all text-[var(--fg-faint)]"
-                    >
-                      {p.artifact.doi}
-                    </a>
+                    {p.artifact.repo && (
+                      <a
+                        href={`${links.github}/${p.artifact.repo}`}
+                        target="_blank"
+                        rel="noopener"
+                        class="link-u inline-block py-1 font-mono text-[0.6875rem] break-all"
+                      >
+                        {p.artifact.repo} ↗
+                      </a>
+                    )}
+                    {p.artifact.doi && (
+                      <a
+                        href={`https://doi.org/${p.artifact.doi}`}
+                        target="_blank"
+                        rel="noopener"
+                        class="link-u mt-0.5 inline-block py-1 font-mono text-[0.6875rem] break-all text-[var(--fg-faint)]"
+                      >
+                        {p.artifact.doi}
+                      </a>
+                    )}
                   </div>
                 )}
               </div>

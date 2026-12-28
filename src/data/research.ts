@@ -16,7 +16,7 @@ export type Paper = {
   /** The number a reviewer would remember. */
   headline: string;
   venue: string;
-  venueTier: 'Journal' | 'Letters' | 'Conference' | 'Workshop';
+  venueTier: 'Journal' | 'Magazine' | 'Letters' | 'Conference' | 'Workshop';
   status: string;
   /** Submission date or target, shown in the meta column. */
   dateline: string;
@@ -36,7 +36,7 @@ export type Paper = {
   facts?: readonly (readonly [string, string])[];
   year: string;
   topics: string[];
-  artifact?: { repo: string; doi: string };
+  artifact?: { repo?: string; doi?: string };
   featured?: boolean;
 };
 
@@ -389,6 +389,86 @@ export const papers: Paper[] = [
     topics: ['Benchmarking', 'Data quality', 'llama.cpp'],
     submitted: '2026-12-27',
     artifact: { repo: 'llama-cpp-scoreboard-rows', doi: '10.5281/zenodo.25669121' },
+  },
+  {
+    // DMLR submission 375 (OpenReview, single-blind), 27 Dec 2026.
+    id: 'candidates-not-steering',
+    title: 'More Candidates, Not Steering: An Agent Competition Campaign and Its Replay on Sixteen Datasets',
+    claim:
+      'Across 16 labelled datasets, an agent loop that steers on its own score beat a two-file control on 14, by 0.0015 AUC on average. A fixed menu with the same number of files did just as well, so most of the gain came from having more candidates, not from steering.',
+    headline: 'Steering beat a same-size fixed menu by only 0.0001 AUC',
+    venue: 'Journal of Data-centric Machine Learning Research',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 27 Dec 2026',
+    year: '2026',
+    topics: ['Agent benchmarks', 'Null results', 'Kaggle'],
+    submitted: '2026-12-27',
+    artifact: { repo: 'agent-nulls' },
+  },
+  {
+    // IEEE Pervasive Computing PC-2026-12-0111, 27 Dec 2026.
+    id: 'decode-prefill-brief',
+    title: 'Edge LLM Benchmarks Should Report Decode and Prefill Separately',
+    claim:
+      'On a Raspberry Pi 5 running a 4-bit 0.5B model, text generation was fastest with two of the four cores, while prompt processing kept getting faster up to four. One tokens-per-second number cannot describe both.',
+    headline: 'Decode peaks at two threads; prefill is 3.1 times as fast at four as at one',
+    venue: 'IEEE Pervasive Computing',
+    venueTier: 'Magazine',
+    status: 'Under review',
+    dateline: 'Submitted 27 Dec 2026',
+    year: '2026',
+    topics: ['LLM inference', 'Benchmarking', 'Raspberry Pi 5'],
+    submitted: '2026-12-27',
+    artifact: { repo: 'llama-roofline', doi: '10.5281/zenodo.23341323' },
+  },
+  {
+    // Journal of Systems and Software JSSOFTWARE-D-26-03910, 27 Dec 2026.
+    id: 'checkable-codes',
+    title: 'Checkable model-made codes for literature audits, with a worked example on on-device LLM benchmarks',
+    claim:
+      'Language models can code papers for a review, but readers need a way to check the codes. Here every code carries evidence a script can test, applied to 60 reports of on-device LLM speed. The median report states 16% of the measurement conditions that apply to it.',
+    headline: 'None of 60 on-device LLM reports says its run order was randomized or interleaved',
+    venue: 'Journal of Systems and Software',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 27 Dec 2026',
+    year: '2026',
+    topics: ['Literature audit', 'Reporting practice', 'On-device LLMs'],
+    submitted: '2026-12-27',
+    artifact: { repo: 'llm-bench-audit', doi: '10.5281/zenodo.25669026' },
+  },
+  {
+    // IEEE Instrumentation & Measurement Magazine IMM-D-26-00128, 27 Dec 2026.
+    id: 'pmic-energy-tutorial',
+    title: 'Measuring Energy per Token on a Raspberry Pi 5 Using Its On-Board Power-Management IC',
+    claim:
+      'A tutorial on turning the power readings built into a Raspberry Pi 5 into energy per generated token, with an uncertainty attached. The readings were not compared with an external meter, so the budget covers precision only.',
+    headline: 'The largest uncertainty the readings reveal is on the Wi-Fi rail, which the workload does not use',
+    venue: 'IEEE Instrumentation & Measurement Magazine',
+    venueTier: 'Magazine',
+    status: 'Under review',
+    dateline: 'Submitted 27 Dec 2026',
+    year: '2026',
+    topics: ['Energy', 'Measurement uncertainty', 'Tutorial'],
+    submitted: '2026-12-27',
+    artifact: { doi: '10.5281/zenodo.25698585' },
+  },
+  {
+    // Information and Software Technology INFSOF-D-26-03353, 27 Dec 2026.
+    id: 'skillsbench-verifiers',
+    title: 'Graded on the Contract: Examining the Verifiers Used by SkillsBench',
+    claim:
+      'SkillsBench reports how much written skills help coding agents, and that result depends on the scripts that grade each run. Of 86 pytest verifiers, 79 use all-or-nothing grading. The verifiers leave room for gains from output format alone, but the public runs show little sign of it.',
+    headline: 'Of 31 runs rescued by skills, none had failed on a missing file or field name',
+    venue: 'Information and Software Technology',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 27 Dec 2026',
+    year: '2026',
+    topics: ['Agent benchmarks', 'Test oracles', 'SkillsBench'],
+    submitted: '2026-12-27',
+    artifact: { repo: 'skills-verifier-audit' },
   },
   {
     // e-Informatica EISEJ-2026-0669, submitted and declined 27 Dec 2026 (no

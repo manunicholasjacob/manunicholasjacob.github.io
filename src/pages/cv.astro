@@ -188,7 +188,7 @@ const paperGroups = [
                 <p class="leading-snug font-medium">{p.title}</p>
                 <p class="mt-1 font-mono text-[0.6875rem] text-[var(--fg-muted)]">
                   {p.venue} · {p.year}
-                  {p.artifact && (
+                  {p.artifact?.doi && (
                     <>
                       {' · '}
                       <a class="inline-block py-1 text-[var(--accent)]" href={`https://doi.org/${p.artifact.doi}`}>
