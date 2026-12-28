@@ -27,7 +27,7 @@ const index: Item[] = [
     k: 'paper',
   })),
   ...repos.map((r) => ({ t: r.name, s: r.blurb.slice(0, 80), href: r.url, k: 'repo' })),
-  ...builds.map((b) => ({ t: b.name, s: `${b.award} · ${b.event}`, href: '/projects', k: 'build' })),
+  ...builds.map((b) => ({ t: b.name, s: [b.award, b.event].filter(Boolean).join(' · '), href: '/projects', k: 'build' })),
   { t: 'Email', s: site.email, href: `mailto:${site.email}`, k: 'link' },
   { t: 'GitHub profile', s: 'github.com/manunicholasjacob', href: links.github, k: 'link' },
   { t: 'LinkedIn', s: 'Professional profile', href: links.linkedin, k: 'link' },
