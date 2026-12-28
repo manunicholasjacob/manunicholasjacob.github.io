@@ -15,9 +15,9 @@ export type NowItem = {
 
 export const current: NowItem[] = [
   {
-    title: 'Nineteen manuscripts on this site in review, none accepted yet',
+    title: 'Twenty-one manuscripts on this site in review, none accepted yet',
     detail:
-      'Sixteen are at journals and magazines and three at workshops. Nine of them went out on 27 December: three to the Journal of Data-centric Machine Learning Research, and one each to Performance Evaluation, Pervasive and Mobile Computing, IEEE Pervasive Computing, the Journal of Systems and Software, IEEE Instrumentation & Measurement Magazine, and Information and Software Technology. The Performance Evaluation and Pervasive and Mobile Computing papers are the thermal-margin and language-model wake studies, rebuilt after they were declined elsewhere in December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. The continuous-integration study was declined at e-Informatica on 27 December. The INT8 study was declined at IEEE Embedded Systems Letters on 21 December and is being rebuilt.',
+      'Eighteen are at journals and magazines and three at workshops. Two went out on 28 December, to the Journal of Artificial Intelligence Research and IEEE Transactions on Emerging Topics in Computing. Nine others went out on 27 December: three to the Journal of Data-centric Machine Learning Research, and one each to Performance Evaluation, Pervasive and Mobile Computing, IEEE Pervasive Computing, the Journal of Systems and Software, IEEE Instrumentation & Measurement Magazine, and Information and Software Technology. The Performance Evaluation and Pervasive and Mobile Computing papers are the thermal-margin and language-model wake studies, rebuilt after they were declined elsewhere in December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. The continuous-integration study was declined at e-Informatica on 27 December. The INT8 study was declined at IEEE Embedded Systems Letters on 21 December and is being rebuilt.',
     status: 'In review',
   },
   {

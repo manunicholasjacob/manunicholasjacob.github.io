@@ -471,6 +471,36 @@ export const papers: Paper[] = [
     artifact: { repo: 'skills-verifier-audit' },
   },
   {
+    // JAIR 26746, 28 Dec 2026. No artifact link: the repositories are private.
+    id: 'which-null',
+    title: 'Which Null? Surrogate Tests for Transfer-Entropy Influence Graphs in AI Agent Conversations',
+    claim:
+      'Transfer entropy with a surrogate test can turn a group chat between AI agents into a graph of who influences whom. When only one agent speaks per turn, a common surrogate, the circular shift, also tests who replies to whom, so in some real chat windows it reports influence that is not there.',
+    headline: 'The error rate depends on whether the null hypothesis fits the question and the data',
+    venue: 'Journal of Artificial Intelligence Research',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 28 Dec 2026',
+    year: '2026',
+    topics: ['AI agents', 'Transfer entropy', 'Null results'],
+    submitted: '2026-12-28',
+  },
+  {
+    // IEEE TETC TETC-2026-12-0766, 28 Dec 2026.
+    id: 'long-context-decode',
+    title: 'Why Decode Slows as Context Grows on Edge CPUs: Separating KV-Cache Traffic from Attention Work in llama.cpp',
+    claim:
+      'Token generation slows as the context gets longer, and reading the key-value cache from memory usually gets the blame. In a pre-registered study of seven models on a Raspberry Pi 5, a laptop and cloud CPUs, that explains only part of the slowdown for models with few key-value heads. Most of the rest is attention computation.',
+    headline: 'Cache reads explain about 10 to 25% of the added time for most models with few key-value heads on the laptop and cloud',
+    venue: 'IEEE Transactions on Emerging Topics in Computing',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 28 Dec 2026',
+    year: '2026',
+    topics: ['LLM inference', 'KV cache', 'Pre-registration'],
+    submitted: '2026-12-28',
+  },
+  {
     // e-Informatica EISEJ-2026-0669, submitted and declined 27 Dec 2026 (no
     // reason given).
     id: 'ci-panels',
@@ -488,8 +518,8 @@ export const papers: Paper[] = [
     artifact: { repo: 'gh-ci-truth', doi: '10.5281/zenodo.25686781' },
   },
   /*
-   * Papers under double-blind review (three conference submissions as of
-   * 16 Dec 2026) are deliberately left off this list. Their status lives in
+   * Papers under double-blind review (conference submissions; checked
+   * 28 Dec 2026) are deliberately left off this list. Their status lives in
    * the private portfolio tracker; do not add one here without checking it.
    */
 ];
