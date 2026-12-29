@@ -486,6 +486,22 @@ export const papers: Paper[] = [
     submitted: '2026-12-28',
   },
   {
+    // IEEE TCC, 28 Dec 2026 (manuscript ID pending). Rebuilt from the CCGrid
+    // 2027 paper declined the same day.
+    id: 'cpu-limit-waiting',
+    title: 'A CPU Limit Bills for Waiting: Predicting the Speed of Multithreaded Programs under Linux Bandwidth Control',
+    claim:
+      'Under a container CPU limit, Linux charges for the time threads spend waiting as well as the time they spend working. One run without the limit is then enough to predict speed under it: the median error is 1.5% over 354 settings on a Raspberry Pi 5 and cloud servers. The method fails on a laptop, and a short test shows which machines behave that way.',
+    headline: 'On a Raspberry Pi 5 limited to two cores, four threads ran at less than half the speed of two',
+    venue: 'IEEE Transactions on Cloud Computing',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 28 Dec 2026',
+    year: '2026',
+    topics: ['Containers', 'CPU limits', 'Linux scheduler'],
+    submitted: '2026-12-28',
+  },
+  {
     // IEEE TETC TETC-2026-12-0766, 28 Dec 2026.
     id: 'long-context-decode',
     title: 'Why Decode Slows as Context Grows on Edge CPUs: Separating KV-Cache Traffic from Attention Work in llama.cpp',
