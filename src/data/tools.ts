@@ -43,11 +43,11 @@ export const tools: Tool[] = [
     slug: 'llama-roofline',
     name: 'llama-roofline',
     command: 'llama-roofline',
-    version: '0.2.3',
-    released: 'Oct 2026',
+    version: '0.2.5',
+    released: 'Dec 2026',
     oneLiner: 'Is your llama.cpp decode memory-bandwidth-bound? Measure it, in one command.',
     what:
-      'Generating a token reads every weight of the model from memory, so decode speed on a CPU is set by memory bandwidth divided by the bytes each token has to read. llama-roofline measures both sides of that on your own machine: the read bandwidth your memory actually sustains, and your own GGUF models through llama-bench across a thread sweep. It then tells you, in words, where you sit and which thread count to use. It also opens a GGUF file and reports what it actually contains under its format label.',
+      'Generating a token reads nearly all of the weights from memory in most models, so decode speed on a CPU is usually set by memory bandwidth divided by the bytes each token has to read. llama-roofline measures both sides of that on your own machine: the read bandwidth your memory actually sustains, and your own GGUF models through llama-bench across a thread sweep. It then tells you, in words, where you sit and which thread count to use. It also opens a GGUF file and reports what it actually contains under its format label.',
     install: ['pip install llama-roofline', 'llama-roofline diagnose'],
     usage: [
       ['llama-roofline diagnose', 'finds your GGUF files and llama-bench, measures, and explains the result'],
