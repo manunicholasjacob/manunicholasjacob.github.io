@@ -73,14 +73,12 @@ export const papers: Paper[] = [
       ['Instrumentation', 'perf counters + PMIC power'],
     ],
     // TECS-2026-0220, declined 11 Nov 2026 (three referees). Revised and
-    // submitted to Springer Cluster Computing 15 Dec 2026; resubmitted
-    // 16 Dec after the technical check (contact details only). Returned again
-    // 21 Dec for a contact detail; resubmit when the journal's site is back,
-    // then set status to 'Under review'.
+    // submitted to Springer Cluster Computing 15 Dec 2026; returned for
+    // contact details and resubmitted 21 Dec (portal: technical check).
     venue: 'Cluster Computing',
     venueTier: 'Journal',
-    status: 'Being resubmitted',
-    dateline: 'Submitted 15 Dec 2026; returned 21 Dec for a contact detail',
+    status: 'Under review',
+    dateline: 'Submitted 15 Dec 2026; resubmitted 21 Dec',
     year: '2026',
     topics: ['Roofline', 'Memory bandwidth', 'Cortex-A76'],
     submitted: '2026-12-15',
