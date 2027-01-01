@@ -468,6 +468,22 @@ export const papers: Paper[] = [
     artifact: { repo: 'skills-verifier-audit' },
   },
   {
+    // European Science Editing (ARPHA) submission 229867, 1 Jan 2027. No fee.
+    id: 'reference-author-errors',
+    title: 'How often do published references list the wrong authors? A cross-sectional audit of reference lists deposited with Crossref',
+    claim:
+      'A check of 667 references from open-access articles published in 2025, each with a matching title. Eight named the wrong authors (1.2%, 95% interval 0.3 to 2.3%), leaving aside omitted or reordered authors. Only 11% of the mismatches flagged by the automated comparison were errors of this kind.',
+    headline: 'About one in 83 references that pass a title check has an author-list error',
+    venue: 'European Science Editing',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 1 Jan 2027',
+    year: '2027',
+    topics: ['Citation accuracy', 'Crossref', 'Research integrity'],
+    submitted: '2027-01-01',
+    artifact: { doi: '10.5281/zenodo.25664180' },
+  },
+  {
     // JAIR 26746, 28 Dec 2026. No artifact link: the repositories are private.
     id: 'which-null',
     title: 'Which Null? Surrogate Tests for Transfer-Entropy Influence Graphs in AI Agent Conversations',
