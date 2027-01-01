@@ -303,7 +303,7 @@ export const papers: Paper[] = [
     claim:
       'Seventeen image classifiers timed in FP32 and INT8 from identical files on an Arm Cortex-A76, two Intel hybrid cores and a Broadwell Xeon. INT8 was faster in 56 of 68 model and core pairs, and the losses differ between cores that all have an integer dot-product instruction. The conversions left in the optimized graph track speedup, but the correlation was not significant on the eight models chosen in advance.',
     headline: 'DenseNet-121: 1.45x faster in INT8 on a Cortex-A76, slowed to 0.76x on Golden Cove',
-    // Journal of Computational Science, submitted 1 Jan 2027 (rebuilt from
+    // Journal of Computational Science JOCSCI-D-27-00005, submitted 1 Jan 2027 (rebuilt from
     // IEEE-ESL-Aug-26-0653, declined 21 Dec 2026).
     venue: 'Journal of Computational Science',
     venueTier: 'Journal',
