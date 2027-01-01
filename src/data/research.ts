@@ -299,22 +299,20 @@ export const papers: Paper[] = [
   },
   {
     id: 'int8-pays',
-    title: 'When Does INT8 Actually Pay on an Edge CPU?',
+    title: 'When Does INT8 Help Meet a Frame Budget? Residual Conversions and Inference Time on Four CPU Cores',
     claim:
-      'Post-training INT8 measured across three microarchitectures on Arm and x86. The dominant effect is dynamic versus static quantization, worth about a factor of four; once both are produced statically, the export representation everyone argues about is worth a median of 1.5% across 27 model and core pairs.',
-    // Median-led, as the manuscript states it (median 1.5%, 21 of 27 pairs
-    // within 5%). The old "about 18%" was the widest single pair, not the
-    // typical one, so it overstated the representation effect.
-    headline: 'Dynamic vs static: about 4x. The representation: a median 1.5%',
-    // IEEE-ESL-Aug-26-0653, submitted 17 Aug 2026; declined 21 Dec 2026
-    // (four reviews; no resubmission bar stated).
-    venue: 'Not under review',
-    venueTier: 'Letters',
-    status: 'Declined',
-    dateline: 'Declined at IEEE Embedded Systems Letters, 21 Dec 2026',
-    submitted: '2026-08-17',
-    year: '2026',
+      'Seventeen image classifiers timed in FP32 and INT8 from identical files on an Arm Cortex-A76, two Intel hybrid cores and a Broadwell Xeon. INT8 was faster in 56 of 68 model and core pairs, and the losses differ between cores that all have an integer dot-product instruction. The conversions left in the optimized graph track speedup, but the correlation was not significant on the eight models chosen in advance.',
+    headline: 'DenseNet-121: 1.45x faster in INT8 on a Cortex-A76, slowed to 0.76x on Golden Cove',
+    // Journal of Computational Science, submitted 1 Jan 2027 (rebuilt from
+    // IEEE-ESL-Aug-26-0653, declined 21 Dec 2026).
+    venue: 'Journal of Computational Science',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 1 Jan 2027',
+    submitted: '2027-01-01',
+    year: '2027',
     topics: ['Quantization', 'Cross-platform', 'ONNX Runtime'],
+    artifact: { doi: '10.5281/zenodo.25875238' },
   },
   {
     id: 'break-even',
@@ -453,16 +451,17 @@ export const papers: Paper[] = [
     artifact: { doi: '10.5281/zenodo.25698585' },
   },
   {
-    // Information and Software Technology INFSOF-D-26-03353, 27 Dec 2026.
+    // Information and Software Technology INFSOF-D-26-03353, 27 Dec 2026; declined
+    // by the editor without review, 1 Jan 2027.
     id: 'skillsbench-verifiers',
     title: 'Graded on the Contract: Examining the Verifiers Used by SkillsBench',
     claim:
       'SkillsBench reports how much written skills help coding agents, and that result depends on the scripts that grade each run. Of 86 pytest verifiers, 79 use all-or-nothing grading. The verifiers leave room for gains from output format alone, but the public runs show little sign of it.',
     headline: 'Of 31 runs rescued by skills, none had failed on a missing file or field name',
-    venue: 'Information and Software Technology',
+    venue: 'Not under review',
     venueTier: 'Journal',
-    status: 'Under review',
-    dateline: 'Submitted 27 Dec 2026',
+    status: 'Declined',
+    dateline: 'Declined at Information and Software Technology, 1 Jan 2027',
     year: '2026',
     topics: ['Agent benchmarks', 'Test oracles', 'SkillsBench'],
     submitted: '2026-12-27',
