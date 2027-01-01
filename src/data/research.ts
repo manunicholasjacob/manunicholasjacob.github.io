@@ -451,20 +451,20 @@ export const papers: Paper[] = [
     artifact: { doi: '10.5281/zenodo.25698585' },
   },
   {
-    // Information and Software Technology INFSOF-D-26-03353, 27 Dec 2026; declined
-    // by the editor without review, 1 Jan 2027.
+    // Journal of Software: Evolution and Process SMR-27-00004, submitted 1 Jan 2027. The first
+    // version (Information and Software Technology INFSOF-D-26-03353) was declined the same day.
     id: 'skillsbench-verifiers',
-    title: 'Graded on the Contract: Examining the Verifiers Used by SkillsBench',
+    title: 'Do Strict Output Checks Inflate the Gain from Agent Skills? An Audit of SkillsBench',
     claim:
-      'SkillsBench reports how much written skills help coding agents, and that result depends on the scripts that grade each run. Of 86 pytest verifiers, 79 use all-or-nothing grading. The verifiers leave room for gains from output format alone, but the public runs show little sign of it.',
-    headline: 'Of 31 runs rescued by skills, none had failed on a missing file or field name',
-    venue: 'Not under review',
+      'SkillsBench measures how much written skills help AI agents, and most of its tests score 0 or 1. The official verifiers of 33 tasks rejected 104 of 117 correct outputs after one change of form, such as a renamed file. Counting failures on form alone as passes in 2,647 public runs still moves the gain of 21.6 points only to between 19.2 and 23.2, depending on how failures are classified.',
+    headline: 'One change of form fails most correct outputs, yet the measured gain barely depends on it',
+    venue: 'Journal of Software: Evolution and Process',
     venueTier: 'Journal',
-    status: 'Declined',
-    dateline: 'Declined at Information and Software Technology, 1 Jan 2027',
-    year: '2026',
+    status: 'Under review',
+    dateline: 'Submitted 1 Jan 2027',
+    year: '2027',
     topics: ['Agent benchmarks', 'Test oracles', 'SkillsBench'],
-    submitted: '2026-12-27',
+    submitted: '2027-01-01',
     artifact: { repo: 'skills-verifier-audit' },
   },
   {
