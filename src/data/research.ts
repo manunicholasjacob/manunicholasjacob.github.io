@@ -515,6 +515,22 @@ export const papers: Paper[] = [
     submitted: '2026-12-28',
   },
   {
+    // Parallel Computing PARCO-D-27-00003, 1 Jan 2027.
+    id: 'gpu-power-readings',
+    title: 'GPU power readings on a Tesla T4 and a laptop RTX 3050: a partial replication, and the effects of access route and polling',
+    claim:
+      'A 2024 study showed that the power sensor on some NVIDIA GPUs sees only part of the runtime. In a pre-registered partial replication on two other GPUs, the published 100 ms refresh period held on a Tesla T4 and the 100 ms averaging window did not. On a laptop GPU, the refresh period was 500 ms through Windows and 100 ms through WSL2 with the same driver. There was no external meter, so the study tests timing and agreement between readings, not accuracy in watts.',
+    headline: 'Polling a Tesla T4 at 353 Hz raised its idle power by 62%',
+    venue: 'Parallel Computing',
+    venueTier: 'Journal',
+    status: 'Under review',
+    dateline: 'Submitted 1 Jan 2027',
+    year: '2027',
+    topics: ['GPU power', 'NVML', 'Replication'],
+    submitted: '2027-01-01',
+    artifact: { doi: '10.5281/zenodo.25868208' },
+  },
+  {
     // e-Informatica EISEJ-2026-0669, submitted and declined 27 Dec 2026 (no
     // reason given).
     id: 'ci-panels',

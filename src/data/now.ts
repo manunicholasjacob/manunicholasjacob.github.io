@@ -5,7 +5,7 @@
  * stale date is worse than no page. Keep entries to things genuinely active.
  */
 
-export const updated = '2026-12-28';
+export const updated = '2027-01-01';
 
 export type NowItem = {
   title: string;
@@ -15,9 +15,9 @@ export type NowItem = {
 
 export const current: NowItem[] = [
   {
-    title: 'Twenty-three manuscripts on this site in review, none accepted yet',
+    title: 'Twenty-four manuscripts on this site in review, none accepted yet',
     detail:
-      'Twenty are at journals and magazines and three at workshops. Three went out on 28 December, to the Journal of Artificial Intelligence Research, IEEE Transactions on Emerging Topics in Computing and IEEE Transactions on Cloud Computing. Nine others went out on 27 December: three to the Journal of Data-centric Machine Learning Research, and one each to Performance Evaluation, Pervasive and Mobile Computing, IEEE Pervasive Computing, the Journal of Systems and Software, IEEE Instrumentation & Measurement Magazine, and Information and Software Technology. The Performance Evaluation and Pervasive and Mobile Computing papers are the thermal-margin and language-model wake studies, rebuilt after they were declined elsewhere in December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. The continuous-integration study was declined at e-Informatica on 27 December. The INT8 study was declined at IEEE Embedded Systems Letters on 21 December and is being rebuilt.',
+      'Twenty-one are at journals and magazines and three at workshops. The newest went to Parallel Computing on 1 January 2027. Three went out on 28 December, to the Journal of Artificial Intelligence Research, IEEE Transactions on Emerging Topics in Computing and IEEE Transactions on Cloud Computing. Nine others went out on 27 December: three to the Journal of Data-centric Machine Learning Research, and one each to Performance Evaluation, Pervasive and Mobile Computing, IEEE Pervasive Computing, the Journal of Systems and Software, IEEE Instrumentation & Measurement Magazine, and Information and Software Technology. The Performance Evaluation and Pervasive and Mobile Computing papers are the thermal-margin and language-model wake studies, rebuilt after they were declined elsewhere in December. The IEEE Design & Test article went back on 15 December as a revision, after a major-revision request; a revision is not an acceptance. The continuous-integration study was declined at e-Informatica on 27 December. The INT8 study was declined at IEEE Embedded Systems Letters on 21 December and is being rebuilt.',
     status: 'In review',
   },
   {
